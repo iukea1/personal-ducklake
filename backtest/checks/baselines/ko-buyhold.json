@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "ko-buyhold",
+  "label": "check: ko-buyhold",
+  "description": "§4d KO buy and hold on the preset settings (no overlay)",
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "KO",
+        "weight": 1.0
+      }
+    ],
+    "start": "2024-02-01",
+    "end": "2026-11-06",
+    "capital": 62000.0,
+    "rebalance": "none",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "cash"
+  },
+  "options": null,
+  "expect": {
+    "final_equity": 103223.24,
+    "max_drawdown": -0.151
+  }
+}

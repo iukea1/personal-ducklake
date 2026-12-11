@@ -1,0 +1,201 @@
+{
+ "base": "base_bars.json",
+ "runs": [
+  {
+   "name": "R02_armA_grid_bars",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21,
+    "options.roll_out_dte": 0,
+    "options.roll_qty": "resize"
+   }
+  },
+  {
+   "name": "R04_armB_grid_bars",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "R06_armA_shock_bars",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21,
+    "options.roll_out_dte": 0,
+    "options.roll_qty": "resize",
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "R08_armB_shock_bars",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.exit_at_dte": 21,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "R10_spy_only_bars",
+   "base": "base_spy_only.json",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {}
+  },
+  {
+   "name": "R12_ref_round3_bars",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.entry_freq": "weekly",
+    "options.max_open": null,
+    "options.take_profit_pct": 50.0,
+    "options.exit_at_dte": 21,
+    "options.vix_steps": [
+     [
+      15,
+      0.2
+     ],
+     [
+      20,
+      0.25
+     ],
+     [
+      30,
+      0.3
+     ],
+     [
+      null,
+      0.35
+     ]
+    ],
+    "options.vix_tranche": 0.3333333333,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "R13_armA_grid_bars_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21,
+    "options.roll_out_dte": 0,
+    "options.roll_qty": "resize",
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "R14_armB_grid_bars_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.exit_at_dte": 21,
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "R15_armA_grid_spxbars",
+   "window": [
+    "2026-03-06",
+    "latest"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21,
+    "options.roll_out_dte": 0,
+    "options.roll_qty": "resize",
+    "options.ticker": "SPX"
+   }
+  },
+  {
+   "name": "R16_armB_grid_spxbars",
+   "window": [
+    "2026-03-06",
+    "latest"
+   ],
+   "set": {
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.exit_at_dte": 21,
+    "options.ticker": "SPX"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "base": "naive.json",
+ "runs": [
+  {
+   "name": "TEST_naive_SPY",
+   "window": [
+    "2026-01-02",
+    "2026-12-03"
+   ]
+  }
+ ]
+}

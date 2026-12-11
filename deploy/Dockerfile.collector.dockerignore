@@ -1,0 +1,14 @@
+# Used only with `-f deploy/Dockerfile.collector`. The image copies pyproject.toml, uv.lock, lakekit/pyproject.toml and
+# web_collector/ only; these keep secrets and bulk out of the build context.
+.git
+.env
+.env.*
+**/.env
+deploy/.secrets
+data
+.venv
+backtest
+.claude
+private_notes
+**/__pycache__
+**/*.pyc

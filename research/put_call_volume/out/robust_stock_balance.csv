@@ -1,0 +1,5 @@
+window,side,events,event_abn_t_pct,random_abn_t_pct,orig_matched_abn_t_pct,orig_matched_missing,orig_matched_missing_mean_abn_t_pct,nearest_abn_t_pct,nearest_missing,nearest_median_abs_gap_pct,nearest_share_gap_over_1pt,nearest_abn_t_pct_gap_le_1pt,event_abn_t_pct_gap_le_1pt
+HOLDOUT,call,4488,2.24628,-0.0549136,1.33664,401,8.09755,1.75718,1,0.0309131,0.136586,1.18684,1.21125
+HOLDOUT,put,2609,-0.995992,-0.0681294,-0.432702,106,3.22824,-0.622431,4,0.0297617,0.159065,-0.432135,-0.447987
+TRAIN,call,2956,2.27532,-0.0702208,1.18248,282,8.3493,1.65486,0,0.0246757,0.161367,1.03394,1.06278
+TRAIN,put,2128,-1.40129,-0.0542659,-0.632326,127,-0.91188,-0.852297,1,0.0256983,0.160714,-0.490835,-0.50988

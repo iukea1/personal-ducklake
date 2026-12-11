@@ -1,0 +1,1093 @@
+{
+ "base": "base_train.json",
+ "runs": [
+  {
+   "name": "g_F0_d10_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1
+   }
+  },
+  {
+   "name": "g_F0_d10_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3
+   }
+  },
+  {
+   "name": "g_F0_d10_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7
+   }
+  },
+  {
+   "name": "g_F0_d10_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10
+   }
+  },
+  {
+   "name": "g_F0_d15_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1
+   }
+  },
+  {
+   "name": "g_F0_d15_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3
+   }
+  },
+  {
+   "name": "g_F0_d15_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7
+   }
+  },
+  {
+   "name": "g_F0_d15_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10
+   }
+  },
+  {
+   "name": "g_F0_d20_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1
+   }
+  },
+  {
+   "name": "g_F0_d20_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3
+   }
+  },
+  {
+   "name": "g_F0_d20_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7
+   }
+  },
+  {
+   "name": "g_F0_d20_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10
+   }
+  },
+  {
+   "name": "g_F0_d30_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1
+   }
+  },
+  {
+   "name": "g_F0_d30_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3
+   }
+  },
+  {
+   "name": "g_F0_d30_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7
+   }
+  },
+  {
+   "name": "g_F0_d30_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10
+   }
+  },
+  {
+   "name": "g_F1close_d10_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3
+   }
+  },
+  {
+   "name": "g_F1close_d10_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7
+   }
+  },
+  {
+   "name": "g_F1close_d10_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14
+   }
+  },
+  {
+   "name": "g_F1close_d10_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "g_F1close_d15_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3
+   }
+  },
+  {
+   "name": "g_F1close_d15_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7
+   }
+  },
+  {
+   "name": "g_F1close_d15_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14
+   }
+  },
+  {
+   "name": "g_F1close_d15_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "g_F1close_d20_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3
+   }
+  },
+  {
+   "name": "g_F1close_d20_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7
+   }
+  },
+  {
+   "name": "g_F1close_d20_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14
+   }
+  },
+  {
+   "name": "g_F1close_d20_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "g_F1close_d30_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3
+   }
+  },
+  {
+   "name": "g_F1close_d30_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7
+   }
+  },
+  {
+   "name": "g_F1close_d30_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14
+   }
+  },
+  {
+   "name": "g_F1close_d30_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "g_F2contango_d10_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d10_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d10_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d10_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d15_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d15_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d15_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d15_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d20_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d20_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d20_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d20_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d30_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d30_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d30_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F2contango_d30_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d10_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d10_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d10_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d10_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.1,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d15_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d15_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d15_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d15_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.15,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d20_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d20_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d20_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d20_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.2,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d30_t7",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 7,
+    "options.monthly_only": false,
+    "options.dte_min": 5,
+    "options.dte_max": 11,
+    "options.exit_sessions_before_expiry": 1,
+    "options.exit_at_dte": 3,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d30_t14",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 14,
+    "options.monthly_only": false,
+    "options.dte_min": 10,
+    "options.dte_max": 20,
+    "options.exit_sessions_before_expiry": 3,
+    "options.exit_at_dte": 7,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d30_t30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 30,
+    "options.monthly_only": false,
+    "options.dte_min": 21,
+    "options.dte_max": 41,
+    "options.exit_sessions_before_expiry": 7,
+    "options.exit_at_dte": 14,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "g_F3both_d30_t45",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.put_delta": 0.3,
+    "options.target_dte": 45,
+    "options.monthly_only": false,
+    "options.dte_min": 31,
+    "options.dte_max": 60,
+    "options.exit_sessions_before_expiry": 10,
+    "options.exit_at_dte": 21,
+    "options.require_contango": true
+   }
+  }
+ ]
+}

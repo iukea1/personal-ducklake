@@ -1,0 +1,530 @@
+{
+  "markets": {
+    "jobs": {
+      "backfill": {
+        "ops": {
+          "backfill_plan": {
+            "op": "backfill_plan",
+            "pool": null
+          },
+          "backfill_worker": {
+            "op": "backfill_worker",
+            "pool": null
+          }
+        },
+        "tags": {
+          "lake/job": "backfill"
+        }
+      },
+      "hello": {
+        "ops": {
+          "hello_op": {
+            "op": "hello_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "600",
+          "lake/job": "hello"
+        }
+      },
+      "markets_asset_checks": {
+        "ops": {
+          "markets_asset_checks_op": {
+            "op": "markets_asset_checks_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "1800",
+          "lake/job": "markets_asset_checks"
+        }
+      },
+      "morning": {
+        "ops": {
+          "morning__build_gold": {
+            "op": "morning__build_gold",
+            "pool": "gold_writer"
+          },
+          "morning__build_gold_holdings_option_candidates": {
+            "op": "morning__build_gold_holdings_option_candidates",
+            "pool": "gold_writer"
+          },
+          "morning__build_gold_option_greeks_daily": {
+            "op": "morning__build_gold_option_greeks_daily",
+            "pool": "gold_writer"
+          },
+          "morning__build_iv_daily": {
+            "op": "morning__build_iv_daily",
+            "pool": "gold_writer"
+          },
+          "morning__cboe_options_worker": {
+            "op": "morning__cboe_options_worker",
+            "pool": null
+          },
+          "morning__check_data_quick": {
+            "op": "morning__check_data_quick",
+            "pool": null
+          },
+          "morning__daily_bars_worker": {
+            "op": "morning__daily_bars_worker",
+            "pool": null
+          },
+          "morning__derive": {
+            "op": "morning__derive",
+            "pool": "gold_writer"
+          },
+          "morning__index_prices_worker": {
+            "op": "morning__index_prices_worker",
+            "pool": null
+          },
+          "morning__load_macro_events": {
+            "op": "morning__load_macro_events",
+            "pool": null
+          },
+          "morning__mark_morning_refresh": {
+            "op": "morning__mark_morning_refresh",
+            "pool": null
+          },
+          "morning__news_worker": {
+            "op": "morning__news_worker",
+            "pool": null
+          },
+          "morning__open_interest_worker": {
+            "op": "morning__open_interest_worker",
+            "pool": null
+          },
+          "morning__seed_actions": {
+            "op": "morning__seed_actions",
+            "pool": null
+          },
+          "morning__seed_calendar": {
+            "op": "morning__seed_calendar",
+            "pool": null
+          },
+          "morning__seed_cboe_options": {
+            "op": "morning__seed_cboe_options",
+            "pool": null
+          },
+          "morning__seed_index_prices": {
+            "op": "morning__seed_index_prices",
+            "pool": null
+          },
+          "morning__seed_news": {
+            "op": "morning__seed_news",
+            "pool": null
+          },
+          "morning__seed_option_bars": {
+            "op": "morning__seed_option_bars",
+            "pool": null
+          },
+          "morning__seed_option_contracts": {
+            "op": "morning__seed_option_contracts",
+            "pool": null
+          },
+          "morning__seed_prices": {
+            "op": "morning__seed_prices",
+            "pool": null
+          },
+          "morning__seed_treasury": {
+            "op": "morning__seed_treasury",
+            "pool": null
+          },
+          "morning__treasury_actions_worker": {
+            "op": "morning__treasury_actions_worker",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "5400",
+          "lake/job": "morning"
+        }
+      },
+      "nightly_minute_bars": {
+        "ops": {
+          "nightly_minute_bars__mark_nightly_done": {
+            "op": "nightly_minute_bars__mark_nightly_done",
+            "pool": null
+          },
+          "nightly_minute_bars__mark_nightly_minute_bars": {
+            "op": "nightly_minute_bars__mark_nightly_minute_bars",
+            "pool": null
+          },
+          "nightly_minute_bars__minute_bars_worker": {
+            "op": "nightly_minute_bars__minute_bars_worker",
+            "pool": null
+          },
+          "nightly_minute_bars__minute_gold": {
+            "op": "nightly_minute_bars__minute_gold",
+            "pool": "gold_writer"
+          },
+          "nightly_minute_bars__seed_minute_bars": {
+            "op": "nightly_minute_bars__seed_minute_bars",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "50400",
+          "lake/job": "nightly_minute_bars"
+        }
+      },
+      "option_snapshots": {
+        "ops": {
+          "option_snapshots__mark_snapshots_for": {
+            "op": "option_snapshots__mark_snapshots_for",
+            "pool": null
+          },
+          "option_snapshots__seed_option_snapshots": {
+            "op": "option_snapshots__seed_option_snapshots",
+            "pool": null
+          },
+          "option_snapshots__seed_option_snapshots_chains": {
+            "op": "option_snapshots__seed_option_snapshots_chains",
+            "pool": null
+          },
+          "option_snapshots__seed_prices": {
+            "op": "option_snapshots__seed_prices",
+            "pool": null
+          },
+          "option_snapshots__snapshot_worker": {
+            "op": "option_snapshots__snapshot_worker",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "7200",
+          "lake/job": "option_snapshots"
+        }
+      },
+      "weekly": {
+        "ops": {
+          "weekly__check_data_quick": {
+            "op": "weekly__check_data_quick",
+            "pool": null
+          },
+          "weekly__derive": {
+            "op": "weekly__derive",
+            "pool": "gold_writer"
+          },
+          "weekly__drain_asset_lookup_news": {
+            "op": "weekly__drain_asset_lookup_news",
+            "pool": null
+          },
+          "weekly__drain_sec_yfinance": {
+            "op": "weekly__drain_sec_yfinance",
+            "pool": null
+          },
+          "weekly__drain_yfinance": {
+            "op": "weekly__drain_yfinance",
+            "pool": null
+          },
+          "weekly__ff_factors_worker": {
+            "op": "weekly__ff_factors_worker",
+            "pool": null
+          },
+          "weekly__mark_weekly_refresh": {
+            "op": "weekly__mark_weekly_refresh",
+            "pool": null
+          },
+          "weekly__mark_workers": {
+            "op": "weekly__mark_workers",
+            "pool": null
+          },
+          "weekly__mark_workers_done": {
+            "op": "weekly__mark_workers_done",
+            "pool": null
+          },
+          "weekly__prune_sec_cache": {
+            "op": "weekly__prune_sec_cache",
+            "pool": null
+          },
+          "weekly__seed_analysts": {
+            "op": "weekly__seed_analysts",
+            "pool": null
+          },
+          "weekly__seed_asset_lookup": {
+            "op": "weekly__seed_asset_lookup",
+            "pool": null
+          },
+          "weekly__seed_dividends": {
+            "op": "weekly__seed_dividends",
+            "pool": null
+          },
+          "weekly__seed_earnings": {
+            "op": "weekly__seed_earnings",
+            "pool": null
+          },
+          "weekly__seed_ff_factors": {
+            "op": "weekly__seed_ff_factors",
+            "pool": null
+          },
+          "weekly__seed_fund_profiles": {
+            "op": "weekly__seed_fund_profiles",
+            "pool": null
+          },
+          "weekly__seed_identities": {
+            "op": "weekly__seed_identities",
+            "pool": null
+          },
+          "weekly__seed_insider_bulk": {
+            "op": "weekly__seed_insider_bulk",
+            "pool": null
+          },
+          "weekly__seed_news": {
+            "op": "weekly__seed_news",
+            "pool": null
+          },
+          "weekly__seed_profiles": {
+            "op": "weekly__seed_profiles",
+            "pool": null
+          },
+          "weekly__seed_sec_bulk_filings": {
+            "op": "weekly__seed_sec_bulk_filings",
+            "pool": null
+          },
+          "weekly__seed_sec_bulk_financials": {
+            "op": "weekly__seed_sec_bulk_financials",
+            "pool": null
+          },
+          "weekly__seed_sec_entities": {
+            "op": "weekly__seed_sec_entities",
+            "pool": null
+          },
+          "weekly__seed_sec_tickers": {
+            "op": "weekly__seed_sec_tickers",
+            "pool": null
+          },
+          "weekly__seed_sp500": {
+            "op": "weekly__seed_sp500",
+            "pool": null
+          },
+          "weekly__sp500_worker": {
+            "op": "weekly__sp500_worker",
+            "pool": null
+          },
+          "weekly__universe_worker": {
+            "op": "weekly__universe_worker",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "172800",
+          "lake/job": "weekly"
+        }
+      }
+    },
+    "schedules": {
+      "markets_asset_checks_evening": {
+        "cron": "15 22 * * 1-5",
+        "default_status": "STOPPED",
+        "job": "markets_asset_checks",
+        "timezone": "America/New_York"
+      },
+      "markets_asset_checks_morning": {
+        "cron": "50 9 * * 1-5",
+        "default_status": "STOPPED",
+        "job": "markets_asset_checks",
+        "timezone": "America/New_York"
+      },
+      "morning_schedule": {
+        "cron": "5 9 * * 1-5",
+        "default_status": "STOPPED",
+        "job": "morning",
+        "timezone": "America/New_York"
+      },
+      "nightly_minute_bars_schedule": {
+        "cron": "5 21 * * 1-5",
+        "default_status": "STOPPED",
+        "job": "nightly_minute_bars",
+        "timezone": "America/New_York"
+      },
+      "option_snapshots_schedule": {
+        "cron": "30 15 * * 1-5",
+        "default_status": "STOPPED",
+        "job": "option_snapshots",
+        "timezone": "America/New_York"
+      },
+      "weekly_schedule": {
+        "cron": "5 6 * * 6",
+        "default_status": "STOPPED",
+        "job": "weekly",
+        "timezone": "America/New_York"
+      }
+    },
+    "sensors": []
+  },
+  "platform": {
+    "jobs": {
+      "catalog_backup": {
+        "ops": {
+          "catalog_backup_op": {
+            "op": "catalog_backup_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "3600",
+          "lake/job": "catalog_backup"
+        }
+      },
+      "hello_platform": {
+        "ops": {
+          "hello_platform_op": {
+            "op": "hello_platform_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "600",
+          "lake/job": "hello_platform"
+        }
+      },
+      "lake_size_guard": {
+        "ops": {
+          "lake_size_guard_op": {
+            "op": "lake_size_guard_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "600",
+          "lake/job": "lake_size_guard"
+        }
+      },
+      "maintain_full": {
+        "ops": {
+          "maintain_full_op": {
+            "op": "maintain_full_op",
+            "pool": "maintenance"
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "10800",
+          "lake/job": "maintain_full"
+        }
+      },
+      "maintain_small": {
+        "ops": {
+          "maintain_small_op": {
+            "op": "maintain_small_op",
+            "pool": "maintenance"
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "1800",
+          "lake/job": "maintain_small"
+        }
+      },
+      "prune_run_containers": {
+        "ops": {
+          "prune_op": {
+            "op": "prune_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "900",
+          "lake/job": "prune_run_containers"
+        }
+      }
+    },
+    "schedules": {
+      "catalog_backup_daily": {
+        "cron": "30 2 * * *",
+        "default_status": "RUNNING",
+        "job": "catalog_backup",
+        "timezone": "America/New_York"
+      },
+      "lake_size_guard_15min": {
+        "cron": "10,25,40,55 * * * *",
+        "default_status": "STOPPED",
+        "job": "lake_size_guard",
+        "timezone": "America/New_York"
+      },
+      "maintain_full_hourly": {
+        "cron": "5 * * * *",
+        "default_status": "STOPPED",
+        "job": "maintain_full",
+        "timezone": "America/New_York"
+      },
+      "maintain_small_15min": {
+        "cron": "20,35,50 * * * *",
+        "default_status": "STOPPED",
+        "job": "maintain_small",
+        "timezone": "America/New_York"
+      },
+      "prune_run_containers_hourly": {
+        "cron": "17 * * * *",
+        "default_status": "RUNNING",
+        "job": "prune_run_containers",
+        "timezone": "America/New_York"
+      }
+    },
+    "sensors": []
+  },
+  "web": {
+    "jobs": {
+      "load_web_events": {
+        "ops": {
+          "load_web_events__gold": {
+            "op": "load_web_events__gold",
+            "pool": "web_gold"
+          },
+          "load_web_events__load": {
+            "op": "load_web_events__load",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "1800",
+          "lake/job": "load_web_events"
+        }
+      },
+      "maintain_web": {
+        "ops": {
+          "maintain_web_op": {
+            "op": "maintain_web_op",
+            "pool": "maintenance"
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "3600",
+          "lake/job": "maintain_web"
+        }
+      },
+      "web_asset_checks": {
+        "ops": {
+          "web_asset_checks_op": {
+            "op": "web_asset_checks_op",
+            "pool": null
+          }
+        },
+        "tags": {
+          "dagster/max_runtime": "900",
+          "lake/job": "web_asset_checks"
+        }
+      }
+    },
+    "schedules": {
+      "load_web_events_10min": {
+        "cron": "*/10 * * * *",
+        "default_status": "STOPPED",
+        "job": "load_web_events",
+        "timezone": "America/New_York"
+      },
+      "maintain_web_hourly": {
+        "cron": "45 * * * *",
+        "default_status": "STOPPED",
+        "job": "maintain_web",
+        "timezone": "America/New_York"
+      },
+      "web_asset_checks_hourly": {
+        "cron": "25 * * * *",
+        "default_status": "STOPPED",
+        "job": "web_asset_checks",
+        "timezone": "America/New_York"
+      }
+    },
+    "sensors": []
+  }
+}

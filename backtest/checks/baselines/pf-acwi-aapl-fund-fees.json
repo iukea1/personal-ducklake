@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "pf-acwi-aapl-fund-fees",
+  "label": "check: pf-acwi-aapl-fund-fees",
+  "description": "§4c ACWI 60 / AAPL 40 quarterly: fund expenses reported only",
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "ACWI",
+        "weight": 0.6
+      },
+      {
+        "symbol": "AAPL",
+        "weight": 0.4
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "quarterly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest"
+  },
+  "options": null,
+  "expect": {
+    "final_equity": 973154.22,
+    "fund_expenses": 9173.83,
+    "avg_expense_ratio": 0.00191
+  }
+}

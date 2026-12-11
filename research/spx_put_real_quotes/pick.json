@@ -1,0 +1,13 @@
+{
+ "qualified": 25,
+ "candidates": 38,
+ "variant": "notp",
+ "delta": 16,
+ "train_net_mean": 7700.2827380952385,
+ "train_max_dd": -160673.69126465544,
+ "runner_up": {
+  "variant": "notp",
+  "delta": 32,
+  "net_mean": 7344.532633463542
+ }
+}

@@ -1,0 +1,11 @@
+window,version,n_state,effect_pp,t_min,placebo_p95_pp
+TRAIN,primary as defined (EQUITY r10 mean),276,0.744222,0.940072,1.40116
+TRAIN,r10 = mean of ln(P/C),284,0.989092,1.41983,1.40625
+TRAIN,r10 = 10-session median,319,0.850073,1.22714,1.30932
+TRAIN,"r10 = mean, daily ratio winsorized at trailing p99",297,0.848335,1.13969,1.30588
+TRAIN,"seams dropped (2006-11-01, 2019-10-07)",238,0.389983,0.42829,1.5328
+HOLDOUT,primary as defined (EQUITY r10 mean),408,0.00637846,0.00954666,1.34299
+HOLDOUT,r10 = mean of ln(P/C),417,0.0450281,0.0695061,1.37215
+HOLDOUT,r10 = 10-session median,445,-0.275953,-0.48624,1.28628
+HOLDOUT,"r10 = mean, daily ratio winsorized at trailing p99",419,0.00563219,0.00863139,1.31256
+HOLDOUT,"seams dropped (2006-11-01, 2019-10-07)",389,-0.316465,-0.522707,1.25793

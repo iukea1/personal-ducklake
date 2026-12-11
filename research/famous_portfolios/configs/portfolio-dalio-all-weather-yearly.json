@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "portfolio-dalio-all-weather-yearly",
+  "label": "Dalio All Weather, yearly",
+  "description": "VTI 30%, TLT 40%, IEF 15%, GLD 7.5%, DBC 7.5%, rebalanced yearly. Source: Ray Dalio in Tony Robbins, MONEY: Master the Game (2014); intermediate Treasuries IEI -> IEF.",
+  "tags": [
+    "preset"
+  ],
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "VTI",
+        "weight": 0.3
+      },
+      {
+        "symbol": "TLT",
+        "weight": 0.4
+      },
+      {
+        "symbol": "IEF",
+        "weight": 0.15
+      },
+      {
+        "symbol": "GLD",
+        "weight": 0.075
+      },
+      {
+        "symbol": "DBC",
+        "weight": 0.075
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest",
+    "universe": null
+  },
+  "options": null
+}

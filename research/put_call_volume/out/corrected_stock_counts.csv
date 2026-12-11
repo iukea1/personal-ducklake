@@ -1,0 +1,7 @@
+win,side,spikes,split_recent,exdiv_next,on_jump_day,on_dropped_jump,in_original,delisting_return_used
+HOLDOUT,call,4599,12,702,11,9,4388,8
+HOLDOUT,mixed,4590,9,28,54,32,4344,7
+HOLDOUT,put,2731,12,16,37,30,2575,7
+TRAIN,call,3223,3,513,12,8,2914,7
+TRAIN,mixed,4697,23,37,48,26,4298,4
+TRAIN,put,2378,8,18,23,16,2102,6

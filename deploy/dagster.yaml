@@ -1,0 +1,116 @@
+# Dagster instance for the lake-orch stack (deploy/compose.yaml). Baked into the lake-dagster image
+# (Dockerfile.dagster) at $DAGSTER_HOME/dagster.yaml for dagster-webserver and dagster-daemon. Run workers get this config through the
+# serialized instance ref, so every env var named here must also exist in the run containers: the run launcher
+# passes the DAGSTER_POSTGRES_* names below (env_vars), and /app/data reaches them through each code location's
+# container context (deploy/compose.yaml).
+# Keys checked against docs.dagster.io (OSS instance configuration, concurrency pools, run tag limits), 2026-12.
+
+telemetry:
+  enabled: false
+
+# Runs, events and schedules all in one Postgres database (`dagster`, provisioned by
+# `deploy/provision_domain.sh dagster --db-only`) on the ci-runners Postgres (UTC, as dagster-postgres requires).
+storage:
+  postgres:
+    postgres_db:
+      hostname:
+        env: DAGSTER_POSTGRES_HOST
+      port:
+        env: DAGSTER_POSTGRES_PORT
+      username:
+        env: DAGSTER_POSTGRES_USER
+      password:
+        env: DAGSTER_POSTGRES_PASSWORD
+      db_name:
+        env: DAGSTER_POSTGRES_DB
+
+# Shared host dir <repo>/data/dagster, mounted at /app/data/dagster in the webserver and daemon; run containers see
+# it through their /app/data mount. Compute logs written by a run container are therefore readable in the UI.
+local_artifact_storage:
+  module: dagster.core.storage.root
+  class: LocalArtifactStorage
+  config:
+    base_dir: /app/data/dagster/storage
+
+compute_logs:
+  module: dagster.core.storage.local_compute_log_manager
+  class: LocalComputeLogManager
+  config:
+    base_dir: /app/data/dagster/compute_logs
+
+# The daemon dequeues runs. Limits live under `concurrency.runs` (the current form; the older
+# run_coordinator.config.tag_concurrency_limits is equivalent but must not be set together with it).
+run_coordinator:
+  module: dagster.core.run_coordinator
+  class: QueuedRunCoordinator
+
+concurrency:
+  runs:
+    max_concurrent_runs: 8
+    # One in-flight run per job, per job: morning never queues behind weekly or a backfill. Every job sets the
+    # `lake/job` tag (stock_lake/orchestration). Deliberately NOT a per-code-location limit.
+    tag_concurrency_limits:
+      - key: lake/job
+        value:
+          applyLimitPerUniqueValue: true
+        limit: 1
+  pools:
+    # `op`: a pool limits concurrent op executions. With `run`, a run would hold its pools from dequeue to end
+    # (weekly would block every gold_writer op for 15-20 h); a blocked op waits inside its run.
+    granularity: op
+    # Pools without an explicit limit (dagster instance concurrency set) default to 1.
+    # Named pools `maintenance`, `gold_writer` and `web_gold` are set explicitly to 1 by deploy/release.sh, because
+    # dagster.yaml has no per-pool limit key in OSS.
+    default_limit: 1
+
+run_launcher:
+  module: dagster_docker
+  class: DockerRunLauncher
+  config:
+    # Run workers write events to Postgres, so they need the storage credentials (values come from the daemon's
+    # / webserver's environment, i.e. deploy/.env).
+    env_vars:
+      - DAGSTER_POSTGRES_HOST
+      - DAGSTER_POSTGRES_PORT
+      - DAGSTER_POSTGRES_USER
+      - DAGSTER_POSTGRES_PASSWORD
+      - DAGSTER_POSTGRES_DB
+    network: lake-orch
+    # Merged SHALLOWLY with each code location's container_kwargs (its --container-context): keep `volumes`,
+    # `mem_limit` and `group_add` only in the locations, and keep this to keys no location sets.
+    # auto_remove stays off: run monitoring finds the container by id; prune_run_containers retires it after 24 h.
+    container_kwargs:
+      # This stack's label on every run container (no compose label: `docker compose down --remove-orphans` would
+      # take them for orphans). prune_run_containers removes only containers carrying it (or on network lake-orch).
+      labels:
+        stock-lake.project: lake-orch
+      # The host resolves through the tailnet DNS (100.100.100.100), whose blocklist answers 0.0.0.0 for
+      # fc.yahoo.com: yfinance then gets no cookie and every Yahoo request in a run container is a 401 (seen
+      # 2026-12-05; the host's cached cookie hid it). Run containers only reach the lake by IP, so they use the
+      # ISP resolvers the host itself has outside the tailnet. Docker's embedded DNS still resolves container names.
+      dns: [1.1.1.1, 1.0.0.1]
+      log_config:
+        type: json-file
+        config:
+          max-size: 50m
+          max-file: "3"
+
+# A run whose container died (OOM kill, docker restart, manual kill) is marked failed instead of hanging.
+# Resuming is not supported by DockerRunLauncher, hence max_resume_run_attempts 0.
+run_monitoring:
+  enabled: true
+  start_timeout_seconds: 300
+  cancel_timeout_seconds: 300
+  max_resume_run_attempts: 0
+  poll_interval_seconds: 60
+  free_slots_after_run_end_seconds: 300
+
+# 30 days of daemon tick history is plenty and keeps the dagster db small.
+retention:
+  schedule:
+    purge_after_days: 30
+  sensor:
+    purge_after_days:
+      skipped: 7
+      failure: 30
+      success: 30

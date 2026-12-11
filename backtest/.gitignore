@@ -1,0 +1,3 @@
+.tools/
+# cached QuantStats tear sheets (regenerated on demand by optlab.cli report / GET /api/runs/<id>/tearsheet)
+results/webapp/*.tearsheet.html

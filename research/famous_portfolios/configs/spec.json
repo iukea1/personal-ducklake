@@ -1,0 +1,270 @@
+{
+ "overrides": {
+  "portfolio.capital": 1000000,
+  "portfolio.rebalance": "yearly",
+  "options": null
+ },
+ "runs": [
+  {
+   "name": "R01_mix_6040",
+   "config": "portfolio-classic-60-40-bogle-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R02_mix_allweather",
+   "config": "portfolio-dalio-all-weather-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R03_mix_permanent",
+   "config": "portfolio-browne-permanent-portfolio-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R04_mix_goldenbutterfly",
+   "config": "portfolio-golden-butterfly-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R05_mix_buffett9010",
+   "config": "portfolio-buffett-90-10-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R06_mix_threefund",
+   "config": "portfolio-bogleheads-three-fund-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R07_mix_swensen",
+   "config": "portfolio-swensen-unconventional-success-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R08_mix_larry",
+   "config": "portfolio-larry-swedroe-larry-portfolio-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R09_mix_coffeehouse",
+   "config": "portfolio-coffeehouse-schultheis-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R10_mix_ivy5",
+   "config": "portfolio-faber-ivy-5-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R11_mix_talmud",
+   "config": "portfolio-talmud-1-3s-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "mix"
+  },
+  {
+   "name": "R12_fac_vti",
+   "config": "portfolio-factor-market-vti-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R13_fac_ijs",
+   "config": "portfolio-factor-small-value-ijs-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R14_fac_vtv",
+   "config": "portfolio-factor-value-vtv-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R15_fac_vug",
+   "config": "portfolio-factor-growth-vug-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R16_fac_mtum",
+   "config": "portfolio-factor-momentum-mtum-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R17_fac_usmv",
+   "config": "portfolio-factor-min-vol-usmv-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R18_fac_qual",
+   "config": "portfolio-factor-quality-qual-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R19_fac_blend",
+   "config": "portfolio-factor-blend-equal-weight-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "factor"
+  },
+  {
+   "name": "R20_scr_momentum",
+   "config": "portfolio-momentum-top-30-by-12-1-month-return-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "screen"
+  },
+  {
+   "name": "R21_scr_lowvol",
+   "config": "portfolio-low-volatility-50-calmest-of-the-top-500-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "screen"
+  },
+  {
+   "name": "R22_scr_magic",
+   "config": "portfolio-magic-formula-top-30-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "screen"
+  },
+  {
+   "name": "R23_scr_piotroski",
+   "config": "portfolio-piotroski-f-score-8-9-value-stocks-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "screen"
+  },
+  {
+   "name": "R24_scr_dogs",
+   "config": "portfolio-dogs-of-the-dow-10-highest-yields-yearly.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "screen"
+  },
+  {
+   "name": "R25_ctl_spy",
+   "config": "portfolio-100-spy.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "control"
+  },
+  {
+   "name": "R26_ctl_tbill",
+   "config": "control-tbill-cash.json",
+   "window": [
+    "2017-01-03",
+    "latest"
+   ],
+   "group": "control"
+  },
+  {
+   "name": "R27_scr_momentum_w18",
+   "config": "portfolio-momentum-top-30-by-12-1-month-return-yearly.json",
+   "window": [
+    "2018-01-02",
+    "latest"
+   ],
+   "group": "screen"
+  },
+  {
+   "name": "R28_ctl_spy_w18",
+   "config": "portfolio-100-spy.json",
+   "window": [
+    "2018-01-02",
+    "latest"
+   ],
+   "group": "control"
+  },
+  {
+   "name": "R29_mix_6040_w18",
+   "config": "portfolio-classic-60-40-bogle-yearly.json",
+   "window": [
+    "2018-01-02",
+    "latest"
+   ],
+   "group": "mix"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# Mounted read-only at /home/app/.ssh/config in platform run containers (deploy/compose.yaml, platform-code
+# container context). Paths are inside the container.
+Host ci-runners
+  HostName 10.0.0.10
+  User runner
+  IdentityFile /home/app/.ssh/ci-runners_ed25519
+  IdentitiesOnly yes
+  UserKnownHostsFile /home/app/.ssh/known_hosts
+  StrictHostKeyChecking yes
+  BatchMode yes
+  ServerAliveInterval 30

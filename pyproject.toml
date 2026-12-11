@@ -1,0 +1,66 @@
+[project]
+name = "stock-lake"
+version = "0.1.0"
+description = "Market data ETL: Alpaca, SEC EDGAR, Treasury and yfinance into a DuckLake"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "lakekit",
+    "duckdb>=2.0.1,<3",
+    "requests>=2.32,<3",
+    "yfinance>=0.2.65",
+    "python-dotenv>=1,<2",
+    "alpaca-py>=0.43,<1",
+    "pandas>=2,<4",
+    "pyarrow>=17,<24",
+    "mcp>=1.10,<2",
+]
+
+[project.scripts]
+lake = "stock_lake.cli:main"
+
+# Data domains (catalogs) found by lakekit.registry; it falls back to the same list (registry.BUILTIN) when the
+# installed metadata predates this group, so nothing breaks before the next `uv sync` / image rebuild.
+[project.entry-points."lakekit.domains"]
+markets = "stock_lake.domain:MARKETS"
+web = "web_lake.domain:WEB"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["stock_lake", "web_lake", "lake_dagster"]
+
+# lakekit (the generic DuckLake core) is its own package in lakekit/pyproject.toml, a member of this workspace and
+# installed editable with the root project. backtest/ is a separate uv project with its own lock.
+[tool.uv.workspace]
+members = ["lakekit"]
+exclude = ["backtest"]
+
+[tool.uv.sources]
+lakekit = { workspace = true }
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+# Dagster code locations and run workers (deploy/Dockerfile.lake). Kept out of the main deps so the host venv and
+# the classic workers never install it: `uv sync --group orchestration`.
+orchestration = [
+    "dagster>=1.12,<2",
+    "dagster-docker>=0.28,<1",
+    "dagster-postgres>=0.28,<1",
+    "dagster-webserver>=1.12,<2",
+]
+# Push collector for the web domain (web_collector/, deploy/Dockerfile.collector). Installed alone in its image with
+# `uv sync --only-group collector`; the host venv never gets it.
+collector = [
+    "starlette>=1,<2",
+    "uvicorn>=0.35,<1",
+    "asyncpg>=0.30,<1",
+]
+# Notebook server (marimo, deploy/compose.workspace.yaml) in the lake image: `uv sync --group notebooks`. sqlglot lets
+# mo.sql cells see which tables and Python names a query uses; results come back as pandas (no polars here).
+notebooks = [
+    "marimo==0.26.0",
+    "sqlglot>=30.11,<31",
+]

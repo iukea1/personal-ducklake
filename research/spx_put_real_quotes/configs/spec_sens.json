@@ -1,0 +1,55 @@
+{
+ "base": "base.json",
+ "runs": [
+  {
+   "name": "TRAINRULEGRID_16_base",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.pm_grid": {}
+   }
+  },
+  {
+   "name": "TRAINRULEGRID_16_notp",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null,
+    "options.pm_grid": {}
+   }
+  },
+  {
+   "name": "HOLDOUTRULEGRID_16_base",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.pm_grid": {}
+   }
+  },
+  {
+   "name": "HOLDOUTRULEGRID_16_notp",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null,
+    "options.pm_grid": {}
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "base": "base_train.json",
+ "runs": [
+  {
+   "name": "TEST_baseline_SPY",
+   "window": [
+    "2026-01-02",
+    "2026-12-03"
+   ]
+  },
+  {
+   "name": "TEST_baseline_slip2_SPY",
+   "window": [
+    "2026-01-02",
+    "2026-12-03"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02
+   }
+  }
+ ]
+}

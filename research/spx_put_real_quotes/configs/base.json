@@ -1,0 +1,10 @@
+{"version": 1, "kind": "options", "label": "spx_put_real_quotes base",
+ "options": {"ticker": "SPX", "quotes": "optionsdx", "quote_series": "both", "start": "2010-01-04", "end": "2017-12-29",
+  "structure": "Short put", "put_delta": 0.16, "entry_freq": "weekly", "target_dte": 45, "dte_min": 35, "dte_max": 55,
+  "monthly_only": false, "min_volume": 0, "max_delta_miss": 0.04, "take_profit_pct": 50.0, "stop_loss_pct": null,
+  "trigger": "close", "exit_sessions_before_expiry": 0, "exit_at_dte": 21, "mark_missing": "model",
+  "sizing": "bp_pct", "bp_pct": 0.25,
+  "vix_steps": [[15, 0.20], [20, 0.25], [30, 0.30], [null, 0.35]], "vix_tranche": 0.3333333333,
+  "max_bp_util": 0.35, "max_open": null, "margin_model": "pm", "pm_grid": {"house_move": -0.15},
+  "margin_call": "liquidate", "capital": 1000000.0, "premium": "money_market", "interest_on_cash": false,
+  "slippage_pct": 0.0, "fee_pct": 0.0, "commission": 1.25}}

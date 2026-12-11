@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "kind": "options",
+ "label": "check: quotes-spx-coverage-warn",
+ "options": {
+  "ticker": "SPX",
+  "start": "2022-06-01",
+  "end": "2024-06-28",
+  "structure": "Short put",
+  "put_delta": 0.16,
+  "entry_freq": "weekly",
+  "target_dte": 45,
+  "dte_min": 35,
+  "dte_max": 55,
+  "monthly_only": false,
+  "exit_at_dte": 21,
+  "exit_sessions_before_expiry": 0,
+  "take_profit_pct": 50,
+  "sizing": "fixed",
+  "fixed_qty": 1,
+  "capital": 1000000,
+  "quotes": "optionsdx"
+ },
+ "name": "quotes-spx-coverage-warn",
+ "description": "SPX quotes past the source's end (2022-06..2024-06; OptionsDX ends 2023-12-29): the run goes ahead and emits data_warnings: one 'coverage' (128 of 522 sessions without quotes) and one 'gap' (2024-01-02..2024-06-28)",
+ "tags": [
+  "quotes",
+  "coverage"
+ ],
+ "expect": {
+  "data_warnings": 2,
+  "data_warnings.coverage": 1,
+  "data_warnings.gap": 1,
+  "quote_sessions_after_data": 124,
+  "trades": 75,
+  "final_equity": 1062890.5
+ }
+}

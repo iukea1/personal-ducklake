@@ -1,0 +1,105 @@
+# workspace: the front door (portal) and the notebook server (notebooks), both on LAKE_IMAGE. Same project and
+# network as compose.yaml, in its own file so it rolls on its own; release.sh starts it only when deploy/.env has
+# WORKSPACE=1 (deploy/README.md "Workspace (front door + notebooks)").
+#
+#   mkdir -p data/notebooks   # notebook folder; must exist and be owned by uid 1000 before the first start
+#   docker compose -p lake-orch -f deploy/compose.workspace.yaml --env-file deploy/.env up -d --no-build notebooks portal
+#   docker compose -p lake-orch -f deploy/compose.workspace.yaml --env-file deploy/.env config -q   # validate (never plain `config`)
+#
+# notebooks: `marimo edit` on data/notebooks (stock_lake/notebooks.py), published on ${NOTEBOOKS_BIND:-127.0.0.1}:2718;
+# tailnet `tailscale serve --bg --https=12718 http://127.0.0.1:2718`, NOTEBOOKS_ORIGINS must list that https origin.
+# Login: NOTEBOOKS_TOKEN from deploy/.env. Lake access: deploy/notebooks.env ONLY (read-only role/identity lake_ro,
+# written by deploy/notebooks_env.py). A notebook runs arbitrary Python: never mount the repo .env here.
+#
+# portal: stdlib page published on 127.0.0.1:${PORTAL_PORT:-8700} (stock_lake/portal.py). On the project's own
+# lake-orch network (not the host network, since 2026-12-06): it checks the stack's services by name and the two host
+# processes (duckpond 8765, optlab 8600, both bound to 0.0.0.0) through host.docker.internal. Reads data/ read-only
+# for the facts strip. Tailnet: `tailscale serve --bg --https=8443 http://127.0.0.1:8700`.
+name: lake-orch
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 50m
+    max-file: "3"
+
+services:
+  notebooks:
+    image: ${LAKE_IMAGE:-lake-markets:dev}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.lake
+    user: "1000:1000"
+    init: true
+    command: ["python", "-m", "stock_lake.notebooks"]
+    env_file:
+      - path: ${LAKE_REPO:?set in deploy/.env}/deploy/notebooks.env   # read-only lake credentials (never .env)
+        required: true
+    environment:
+      NOTEBOOKS_TOKEN: ${NOTEBOOKS_TOKEN:?set in deploy/.env (deploy/notebooks_env.py --token)}
+      NOTEBOOKS_DIR: /app/data/notebooks
+      NOTEBOOKS_HOST: 0.0.0.0
+      NOTEBOOKS_PORT: "2718"
+      NOTEBOOKS_ORIGINS: ${NOTEBOOKS_ORIGINS:-https://lake-box.example.ts.net:12718}
+      DUCKDB_MEMORY_LIMIT: ${NOTEBOOKS_DUCKDB_MEMORY:-4GB}
+    volumes:
+      - ${LAKE_REPO}/data/notebooks:/app/data/notebooks
+    ports:
+      - "${NOTEBOOKS_BIND:-127.0.0.1}:${NOTEBOOKS_HOST_PORT:-2718}:2718"
+    networks: [lake-orch]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: ${NOTEBOOKS_MEM_LIMIT:-8g}
+    pids_limit: 512
+    stop_grace_period: 20s
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:2718/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 30s
+      retries: 3
+    restart: unless-stopped
+    logging: *logging
+
+  portal:
+    image: ${LAKE_IMAGE:-lake-markets:dev}
+    user: "1000:1000"
+    init: true
+    command: ["python", "-m", "stock_lake.portal"]
+    networks: [lake-orch]
+    ports:
+      - "127.0.0.1:${PORTAL_PORT:-8700}:8700"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      PORTAL_LISTEN: 0.0.0.0          # inside the container; the host side is published on 127.0.0.1 only
+      PORTAL_PORT: "8700"
+      PORTAL_BASE: ${PORTAL_BASE:-https://lake-box.example.ts.net}
+      PORTAL_DATA_DIR: /host-data
+      PORTAL_DAGSTER_CHECK: http://dagster-webserver:3000/server_info
+      PORTAL_SQL_CHECK: http://sql-ui:4213/info
+      PORTAL_NOTEBOOKS_CHECK: http://notebooks:2718/health
+      PORTAL_COLLECTOR_CHECK: http://web-collector:8780/readyz
+      PORTAL_DUCKPOND_CHECK: http://host.docker.internal:8765/
+      PORTAL_OPTLAB_CHECK: http://host.docker.internal:8600/
+      DAGSTER_GRAPHQL_URL: http://dagster-webserver:3000/graphql
+    volumes:
+      - ${LAKE_REPO}/data:/host-data:ro
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: ${PORTAL_MEM_LIMIT:-256m}
+    pids_limit: 64
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os, urllib.request as u; u.urlopen('http://127.0.0.1:' + os.environ['PORTAL_PORT'] + '/healthz', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 10s
+      retries: 3
+    restart: unless-stopped
+    logging: *logging
+
+networks:
+  lake-orch:
+    name: lake-orch

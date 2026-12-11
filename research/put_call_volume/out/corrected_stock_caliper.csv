@@ -1,0 +1,9 @@
+version,window,placebo,n,spread_pp,t_min,shuffle_p95_pp
+A,TRAIN,nearest-move,5058,0.24871,0.832111,0.520754
+A,TRAIN,"nearest-move, gap <= 1 pt",4111,0.34612,1.07025,0.551551
+A,HOLDOUT,nearest-move,6583,-0.234407,-0.643473,0.635512
+A,HOLDOUT,"nearest-move, gap <= 1 pt",5468,-0.220751,-0.717477,0.621163
+B,TRAIN,nearest-move,5021,0.316838,1.19808,0.506837
+B,TRAIN,"nearest-move, gap <= 1 pt",4103,0.317043,1.07558,0.47854
+B,HOLDOUT,nearest-move,6526,-0.103618,-0.386873,0.557077
+B,HOLDOUT,"nearest-move, gap <= 1 pt",5457,-0.209609,-0.756458,0.599322

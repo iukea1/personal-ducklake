@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "owner8-lots-off-rebuy",
+  "label": "check: owner8-lots-off-rebuy",
+  "description": "§4d the owner's 8-holding $550k config (runs 063344-571f + 063252-0ab7, max_open 20), round lots off, rebuy; split_handling roll (the default since 2026-11-09) rolls the NVDA option open over the 2024-06-10 10:1 split into its successor (stale: 7,737,532.75)",
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.125
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.125
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.125
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.125
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.125
+      },
+      {
+        "symbol": "META",
+        "weight": 0.125
+      },
+      {
+        "symbol": "QQQ",
+        "weight": 0.125
+      },
+      {
+        "symbol": "SPY",
+        "weight": 0.125
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 550000.0,
+    "rebalance": "quarterly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest"
+  },
+  "options": {
+    "ticker": "AAPL",
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "structure": "Covered call",
+    "put_delta": 0.3,
+    "call_delta": 0.14,
+    "wing_mode": "width",
+    "wing_width": 5.0,
+    "wing_delta": 0.1,
+    "entry_freq": "monthly",
+    "every_n": 5,
+    "target_dte": 45,
+    "dte_min": 20,
+    "dte_max": 60,
+    "monthly_only": true,
+    "min_volume": 10,
+    "max_delta_miss": 0.05,
+    "take_profit_pct": 65.0,
+    "stop_loss_pct": null,
+    "trigger": "close",
+    "exit_sessions_before_expiry": 0,
+    "exit_at_dte": null,
+    "max_hold_days": null,
+    "exit_on_breach": false,
+    "mark_missing": "last",
+    "sizing": "bp_pct",
+    "bp_pct": 0.3,
+    "fixed_qty": 1,
+    "risk_pct": 0.02,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "max_contracts": null,
+    "max_bp_util": 1.0,
+    "max_open": 20,
+    "min_credit": 1.1,
+    "iv_min": null,
+    "iv_max": null,
+    "trend_sma": null,
+    "avoid_earnings": false,
+    "dd_pause_pct": null,
+    "vix_min": null,
+    "vix_max": null,
+    "require_contango": false,
+    "vix_pct_max": null,
+    "iv_rank_min": null,
+    "iv_rank_max": null,
+    "avoid_events": [],
+    "event_window": "before_expiry",
+    "margin_call": "liquidate",
+    "capital": 550000.0,
+    "fee_pct": 0.01,
+    "commission": 1.0,
+    "slippage_pct": 0.0,
+    "interest_on_cash": true,
+    "premium": "pool",
+    "rate_match": "expiry",
+    "min_strike_vs_basis": 0.04,
+    "basis_mode": "net_premium",
+    "below_basis": "next_strike",
+    "called_away": "rebuy",
+    "cc_reenter_after_rebuy": false,
+    "cc_underlyings": "all",
+    "cc_round_lots": false
+  },
+  "expect": {
+    "final_equity": 7612744.69,
+    "cc_contracts_sold": 4766,
+    "cc_uncovered_days": 201,
+    "max_loan": 0.02,
+    "interest_paid": 148.19,
+    "cc_rebuys_full": 16,
+    "cc_rebuys_partial": 4,
+    "attribution_residual": {
+      "value": 0.0,
+      "abs": 1e-06
+    }
+  }
+}

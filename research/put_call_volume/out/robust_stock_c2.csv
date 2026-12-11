@@ -1,0 +1,9 @@
+window,leg,weeks,names_per_week,turnover_mean,entry_lag_mean,entry_lag_max,entry_lag_min
+TRAIN,call,71,36.0282,0.942972,2.65559,5,1
+TRAIN,put,71,24.3521,0.921352,2.64315,5,1
+TRAIN,all,71,103.408,0.839758,2.59929,5,1
+TRAIN,call+put (L/S both legs),71,60.3803,,,,
+HOLDOUT,call,71,54.0563,0.89349,2.66623,5,1
+HOLDOUT,put,71,30.0845,0.909038,2.69242,5,1
+HOLDOUT,all,71,130.282,0.818738,2.63492,5,1
+HOLDOUT,call+put (L/S both legs),71,84.1408,,,,

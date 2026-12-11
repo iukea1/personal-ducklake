@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "pf-spy-div-cash-monthly",
+  "label": "check: pf-spy-div-cash-monthly",
+  "description": "§4b dividends to cash, monthly rebalance, cash interest (≈ DRIP)",
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "SPY",
+        "weight": 1.0
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "monthly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 0.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "cash"
+  },
+  "options": null,
+  "expect": {
+    "final_equity": 651666.1
+  }
+}

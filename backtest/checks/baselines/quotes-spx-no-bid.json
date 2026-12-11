@@ -1,0 +1,33 @@
+{
+ "version": 1,
+ "kind": "options",
+ "label": "check: quotes-spx-no-bid",
+ "options": {
+  "ticker": "SPX",
+  "start": "2012-01-01",
+  "end": "2012-12-31",
+  "structure": "Short put",
+  "put_delta": 0.003,
+  "max_delta_miss": 0.01,
+  "entry_freq": "weekly",
+  "target_dte": 45,
+  "dte_min": 30,
+  "dte_max": 60,
+  "monthly_only": false,
+  "min_volume": 0,
+  "sizing": "fixed",
+  "fixed_qty": 1,
+  "capital": 100000,
+  "quotes": "optionsdx"
+ },
+ "name": "quotes-spx-no-bid",
+ "description": "SPX quotes: a 0.003-delta short put target (min_volume 0) in 2012 lands on far-OTM puts with bid 0; those sells never fill (entry skipped: no bid)",
+ "tags": [
+  "quotes"
+ ],
+ "expect": {
+  "final_equity": 100078.5,
+  "trades": 28,
+  "quote_no_bid_skips": 23
+ }
+}

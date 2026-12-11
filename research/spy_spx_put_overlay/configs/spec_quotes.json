@@ -1,0 +1,129 @@
+{
+ "base": "base_quotes.json",
+ "runs": [
+  {
+   "name": "R01_armA_grid_quotes",
+   "window": [
+    "2016-01-04",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21,
+    "options.roll_out_dte": 0,
+    "options.roll_qty": "resize"
+   }
+  },
+  {
+   "name": "R03_armB_grid_quotes",
+   "window": [
+    "2016-01-04",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "R05_armA_shock_quotes",
+   "window": [
+    "2016-01-04",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21,
+    "options.roll_out_dte": 0,
+    "options.roll_qty": "resize",
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "R07_armB_shock_quotes",
+   "window": [
+    "2016-01-04",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.exit_at_dte": 21,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "R09_spy_only_quotes",
+   "base": "base_spy_only.json",
+   "window": [
+    "2016-01-04",
+    "2023-12-29"
+   ],
+   "set": {}
+  },
+  {
+   "name": "R11_ref_round3_quotes",
+   "window": [
+    "2016-01-04",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.entry_freq": "weekly",
+    "options.max_open": null,
+    "options.take_profit_pct": 50.0,
+    "options.exit_at_dte": 21,
+    "options.vix_steps": [
+     [
+      15,
+      0.2
+     ],
+     [
+      20,
+      0.25
+     ],
+     [
+      30,
+      0.3
+     ],
+     [
+      null,
+      0.35
+     ]
+    ],
+    "options.vix_tranche": 0.3333333333,
+    "options.max_bp_util": 0.35
+   }
+  }
+ ]
+}

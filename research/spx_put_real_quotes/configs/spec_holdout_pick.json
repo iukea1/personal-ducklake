@@ -1,0 +1,17 @@
+{
+ "base": "base.json",
+ "runs": [
+  {
+   "name": "HOLDOUT_16_notp",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null
+   }
+  }
+ ]
+}

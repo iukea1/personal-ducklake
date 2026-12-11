@@ -1,0 +1,86 @@
+# Dagster stack for the lake (Phase 2). Project name lake-orch; other compose projects (ledgerlight) share this
+# Docker host, so everything here is named lake-orch / lake-* and run containers carry the dagster/run_id label.
+#
+#   docker compose -f deploy/compose.yaml up -d            # values from deploy/.env (gitignored, see .env.example)
+#   deploy/release.sh [SHA]                                 # build lake-markets:<sha>, lake deploy, roll the stack
+#
+# Secrets come only from deploy/.env (compose reads it for ${...} interpolation because it sits next to this
+# file). deploy/release.sh rewrites LAKE_IMAGE / DAGSTER_IMAGE there.
+name: lake-orch
+
+# The code servers (markets-code, platform-code, web-code, ...): generated from lake_dagster/locations.py.
+include:
+  - compose.locations.yaml
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 50m
+    max-file: "3"
+
+# Storage credentials of the webserver/daemon (compose.locations.yaml repeats them for the code servers).
+x-dagster-pg-env: &dagster-pg-env
+  DAGSTER_POSTGRES_HOST: ${DAGSTER_POSTGRES_HOST:?set in deploy/.env}
+  DAGSTER_POSTGRES_PORT: ${DAGSTER_POSTGRES_PORT:-5432}
+  DAGSTER_POSTGRES_USER: ${DAGSTER_POSTGRES_USER:?set in deploy/.env}
+  DAGSTER_POSTGRES_PASSWORD: ${DAGSTER_POSTGRES_PASSWORD:?set in deploy/.env}
+  DAGSTER_POSTGRES_DB: ${DAGSTER_POSTGRES_DB:-dagster}
+
+# webserver + daemon: the shared data/dagster dir (compute logs, artifacts) and the Docker socket (the daemon
+# launches runs; the webserver terminates them). dagster.yaml and workspace.yaml are baked into the image
+# (Dockerfile.dagster), so a running stack never depends on the scratch dir release.sh built it from.
+x-dagster-service: &dagster-service
+  image: ${DAGSTER_IMAGE:?set by deploy/release.sh}
+  build:
+    context: .
+    dockerfile: Dockerfile.dagster
+    args:
+      DAGSTER_VERSION: ${DAGSTER_VERSION:-}
+      DAGSTER_LIBS_VERSION: ${DAGSTER_LIBS_VERSION:-}
+  user: "1000:1000"
+  group_add:
+    - "${DOCKER_GID:-988}"
+  environment:
+    <<: *dagster-pg-env
+  volumes:
+    - ${LAKE_REPO:?set in deploy/.env}/data/dagster:/app/data/dagster
+    - /var/run/docker.sock:/var/run/docker.sock
+  networks: [lake-orch]
+  restart: unless-stopped
+  logging: *logging
+  # Every code server of compose.locations.yaml (tests/deploy checks this list against the manifest).
+  depends_on:
+    markets-code:
+      condition: service_started
+    platform-code:
+      condition: service_started
+    web-code:
+      condition: service_started
+
+services:
+  dagster-webserver:
+    <<: *dagster-service
+    command: ["dagster-webserver", "-h", "0.0.0.0", "-p", "3000", "-w", "/opt/dagster/dagster_home/workspace.yaml"]
+    ports:
+      - "127.0.0.1:${DAGSTER_UI_PORT:-3070}:3000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/server_info', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  dagster-daemon:
+    <<: *dagster-service
+    command: ["dagster-daemon", "run", "-w", "/opt/dagster/dagster_home/workspace.yaml"]
+    healthcheck:
+      # Fails when a daemon (scheduler, sensors, run queue, run monitoring) has stopped heartbeating.
+      test: ["CMD", "dagster-daemon", "liveness-check"]
+      interval: 60s
+      timeout: 30s
+      retries: 3
+      start_period: 120s
+
+networks:
+  lake-orch:
+    name: lake-orch

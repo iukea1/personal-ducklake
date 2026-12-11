@@ -1,0 +1,36 @@
+# Manual corrections to corporate events, loaded into lake.event_overrides by scripts/derive.py on every run.
+# Lines starting with # are comments. One row per change; data_issues.suggested_override gives ready lines.
+#   op = add       a missing event (confidence 'override', applied)
+#        set       replace share_ratio / cash_amount / other_* / terminal_cash of the event matching
+#                  (symbol, event_type, ex_date +-3 days); empty fields keep the source value
+#        suppress  drop the matching event(s) from all factors (status 'suppressed')
+#   share_ratio = new shares per old share (10 = 10-for-1, 0.05 = 1-for-20); cash_amount in dollars, as paid
+# Example (commented out):
+# XYZ,2024-03-15,reverse_split,add,0.1,,,,,"1-for-10 per 8-K 2024-03-12"
+symbol,ex_date,event_type,op,share_ratio,cash_amount,other_symbol,other_ratio,terminal_cash,note
+# Terminal values for large caps that delisted with no recorded merger event (2026-11-09; listed by
+# scripts/missing_terminal_values.sql). Terms per the acquirer's completion release / merger proxy; each line was checked
+# against the lake: cash + ratio x acquirer close on the date lands within ~4% of the target's last close.
+CELG,2019-11-20,stock_cash_merger,add,,,BMY,1,50,"BMS completed Celgene 2019-11-20: $50.00 cash + 1 BMY share + 1 CVR (BMY.RT, first close $2.25, expired worthless 2021-01) per share; CVR left out"
+SHPG,2019-01-08,stock_cash_merger,add,,,TAK,5.034,90.99,"Takeda completed Shire 2019-01-08: per Shire share $30.33 + 0.839 Takeda shares (1.678 TAK ADS); per SHPG ADS (= 3 shares) $90.99 + 5.034 TAK ADS (Takeda depositary instruction letter)"
+WCG,2020-01-23,stock_cash_merger,add,,,CNC,3.38,120,"Centene completed WellCare 2020-01-23: $120.00 cash + 3.38 CNC shares per share"
+ESRX,2018-12-20,stock_cash_merger,add,,,CI,0.2434,48.75,"Cigna completed Express Scripts 2018-12-20: $48.75 cash + 0.2434 new Cigna (CI) shares per share"
+PF,2018-10-26,stock_cash_merger,add,,,CAG,0.6494,43.11,"Conagra completed Pinnacle Foods 2018-10-26: $43.11 cash + 0.6494 CAG shares per share"
+WP,2019-07-31,stock_cash_merger,add,,,FIS,0.9287,11,"FIS completed Worldpay 2019-07-31: 0.9287 FIS shares + $11.00 cash per share"
+GG,2019-04-18,stock_cash_merger,add,,,NEM,0.328,0.02,"Newmont completed Goldcorp 2019-04-18: 0.3280 NEM shares + $0.02 cash per share"
+RTN,2020-04-03,stock_merger,add,,,RTX,2.3348,,"UTC-Raytheon merger completed 2020-04-03: 2.3348 Raytheon Technologies (RTX) shares per RTN share"
+SCG,2019-01-02,stock_merger,add,,,D,0.669,,"Dominion completed SCANA 2019-01-02: 0.6690 D shares per share"
+TSS,2019-09-18,stock_merger,add,,,GPN,0.8101,,"Global Payments completed TSYS 2019-09-18: 0.8101 GPN shares per share"
+FDC,2019-07-29,stock_merger,add,,,FISV,0.303,,"Fiserv completed First Data 2019-07-29: 0.303 FISV shares per share (FISV prices; ticker FI from 2023)"
+DATA,2019-08-01,stock_merger,add,,,CRM,1.103,,"Salesforce completed Tableau 2019-08-01: 1.103 CRM shares per share"
+BMS,2019-06-11,stock_merger,add,,,AMCR,5.1,,"Amcor completed Bemis 2019-06-11: 5.1 Amcor (AMCR) shares per share"
+LPT,2020-02-04,stock_merger,add,,,PLD,0.675,,"Prologis completed Liberty Property Trust 2020-02-04: 0.675 PLD shares per share"
+RHT,2019-07-09,cash_merger,add,,,,,190,"IBM completed Red Hat 2019-07-09: $190.00 cash per share"
+TSRO,2019-01-22,cash_merger,add,,,,,75,"GSK completed Tesaro 2019-01-22: $75.00 cash per share"
+LOXO,2019-02-15,cash_merger,add,,,,,235,"Lilly completed Loxo Oncology 2019-02-15: $235.00 cash per share"
+IDTI,2019-03-29,cash_merger,add,,,,,49,"Renesas completed IDT 2019-03-29 (US): $49.00 cash per share"
+ELLI,2019-04-17,cash_merger,add,,,,,99,"Thoma Bravo completed Ellie Mae 2019-04-17: $99.00 cash per share"
+MDCO,2020-01-06,cash_merger,add,,,,,85,"Novartis completed The Medicines Company 2020-01-06: $85.00 cash per share"
+ZAYO,2020-03-09,cash_merger,add,,,,,35,"Digital Colony/EQT completed Zayo 2020-03-09: $35.00 cash per share"
+FTSV,2020-04-07,cash_merger,add,,,,,95.5,"Gilead completed Forty Seven 2020-04-07: $95.50 cash per share"
+APC,2019-08-08,stock_cash_merger,add,,,OXY,0.2934,59,"Occidental completed Anadarko 2019-08-08: $59.00 cash + 0.2934 OXY shares per share. APC was reused by ARKO Petroleum from 2026-02-12 (ticker_segments)"

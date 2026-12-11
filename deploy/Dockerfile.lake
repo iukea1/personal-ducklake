@@ -1,0 +1,54 @@
+# syntax=docker/dockerfile:1
+# Run image for one lake domain: the Dagster code servers (markets, platform, web), every per-run container, and the
+# workspace services (sql-ui, notebooks, portal).
+# Build context = `git archive <merged sha>` exported to a scratch dir (deploy/release.sh), never the shared working
+# tree. /app is laid out like the repo, so the classic relative command lines (.venv/bin/python pipeline.py ...)
+# work from WORKDIR /app.
+#   docker build -f deploy/Dockerfile.lake --build-arg LAKE_RELEASE=<sha> -t lake-markets:<sha> <export dir>
+FROM python:3.12-slim
+
+COPY --from=ghcr.io/astral-sh/uv:0.12.21 /uv /uvx /bin/
+
+# ssh: platform jobs run `ssh ci-runners ...` (du, SeaweedFS vacuum); key/config are mounted read-only at run time.
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends openssh-client ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN groupadd -g 1000 app && useradd -u 1000 -g 1000 -m -d /home/app -s /bin/bash app \
+    && mkdir -p /app/data/scratch && chown -R app:app /app
+
+USER app
+ENV HOME=/home/app \
+    UV_PROJECT_ENVIRONMENT=/app/.venv \
+    UV_PYTHON_DOWNLOADS=never \
+    UV_LINK_MODE=copy \
+    UV_COMPILE_BYTECODE=1
+WORKDIR /app
+
+# Dependencies first (cached while the pyproject.toml files and uv.lock are unchanged), then the code. lakekit/ is a
+# uv workspace member: its pyproject.toml must be present for --locked, and --no-install-workspace skips both projects.
+# Groups: orchestration (Dagster) and notebooks (marimo + sqlglot, ~11 small packages: one image for both keeps
+# release.sh's single LAKE_IMAGE row).
+COPY --chown=app:app pyproject.toml uv.lock README.md ./
+COPY --chown=app:app lakekit/pyproject.toml lakekit/README.md ./lakekit/
+RUN --mount=type=cache,target=/home/app/.cache/uv,uid=1000,gid=1000 \
+    uv sync --locked --no-dev --group orchestration --group notebooks --no-install-workspace
+COPY --chown=app:app . .
+RUN --mount=type=cache,target=/home/app/.cache/uv,uid=1000,gid=1000 \
+    uv sync --locked --no-dev --group orchestration --group notebooks
+
+# DuckDB extensions into $HOME/.duckdb, so the runtime `INSTALL ducklake/postgres/httpfs` (lakekit/lake.py) is a
+# no-op and run containers need no extension download. ui, autocomplete, icu, json: the SQL editor
+# (stock_lake/sqlui.py) loads them before its sandbox turns external access off.
+RUN .venv/bin/python -c "import duckdb; c = duckdb.connect(); \
+[c.execute(f'INSTALL {e}; LOAD {e}') for e in ('ducklake', 'postgres', 'httpfs', 'ui', 'autocomplete', 'icu', 'json')]; \
+print(duckdb.__version__)"
+
+ARG LAKE_RELEASE=dev
+ARG LAKE_DOMAIN=markets
+LABEL stock-lake.image="lake-${LAKE_DOMAIN}" stock-lake.release="${LAKE_RELEASE}"
+ENV LAKE_RELEASE=${LAKE_RELEASE} \
+    DATA_DIR=/app/data \
+    DUCKDB_TEMP_DIR=/app/data/scratch \
+    PATH=/app/.venv/bin:$PATH \
+    PYTHONUNBUFFERED=1

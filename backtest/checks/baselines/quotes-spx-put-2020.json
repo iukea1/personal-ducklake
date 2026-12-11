@@ -1,0 +1,40 @@
+{
+ "version": 1,
+ "kind": "options",
+ "label": "check: quotes-spx-put-2020",
+ "options": {
+  "ticker": "SPX",
+  "start": "2019-06-01",
+  "end": "2020-06-30",
+  "structure": "Short put",
+  "put_delta": 0.16,
+  "entry_freq": "weekly",
+  "target_dte": 45,
+  "dte_min": 35,
+  "dte_max": 55,
+  "monthly_only": false,
+  "exit_at_dte": 21,
+  "exit_sessions_before_expiry": 0,
+  "take_profit_pct": 50,
+  "sizing": "bp_pct",
+  "bp_pct": 0.3,
+  "max_bp_util": 0.5,
+  "capital": 1000000,
+  "margin_model": "reg_t",
+  "quotes": "optionsdx"
+ },
+ "name": "quotes-spx-put-2020",
+ "description": "SPX 16-delta short put on OptionsDX quotes (sell at the bid, buy back at the ask), weekly, 45 DTE, TP 50% / 21 DTE, reg-T, through the March 2020 crash (two margin-call liquidations)",
+ "tags": [
+  "quotes"
+ ],
+ "expect": {
+  "final_equity": 877011.76,
+  "trades": 44,
+  "max_drawdown": -0.3944,
+  "quote_spread_cost": 17688.5,
+  "quote_missing_leg_days": 4,
+  "quote_gap_sessions": 3,
+  "worst_trade": -132526.62
+ }
+}

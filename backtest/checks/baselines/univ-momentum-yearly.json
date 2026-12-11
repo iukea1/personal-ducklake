@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "univ-momentum-yearly",
+  "label": "check: univ-momentum-yearly",
+  "description": "§4k famous screens: 12-1 momentum, top 20 of the 500 largest, yearly, 2024-01-02 → 2025-12-31, vs SPY (snapshot 68905, 2026-12-07; hand-checked: see docs/DEBUGGING.md §4k)",
+  "portfolio": {
+    "holdings": [],
+    "start": "2024-01-02",
+    "end": "2025-12-31",
+    "capital": 100000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest",
+    "universe": {
+      "screen": "momentum",
+      "n": 20,
+      "rebalance": "yearly",
+      "weighting": "equal",
+      "min_price": 5.0,
+      "base_n": 500
+    }
+  },
+  "options": null,
+  "expect": {
+    "final_equity": 230106.51,
+    "trades": 0,
+    "max_drawdown": -0.3288,
+    "rebalance_count": 1
+  }
+}

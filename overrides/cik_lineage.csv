@@ -1,0 +1,10 @@
+# Manual CIK lineage links, loaded by cik_lineage.py (scripts/derive.py) on every run. Lines starting with # are comments.
+# cik_lineage links a successor CIK to the CIK(s) it replaced when the evidence is in the lake (8-K12B + the old CIK's
+# delisting/deregistration notice + the successor's XBRL repeating the old CIK's numbers). Use this file only where
+# that evidence can't settle it, with the source in `note`:
+#   op = add       link successor_cik -> predecessor_cik, the old CIK's filings counting until succession_date - 1;
+#                  it becomes the successor's primary predecessor (its shares carried the ticker)
+#        suppress  drop an automatic link (kept with status 'suppressed', out of every chain); succession_date optional
+# CIKs may be written without leading zeros.
+successor_cik,predecessor_cik,succession_date,op,note
+1618755,1547282,,suppress,"Restaurant Brands International LP (exchangeable units, QSP) co-registered with QSR as successor of Burger King Worldwide (8-K12B 2014-12-15); BKW holders got QSR shares, so the BK shares carry on under QSR (0001618756) only"

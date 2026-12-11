@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "defaults-six-1m",
+  "label": "check: defaults-six-1m",
+  "description": "TODAY'S DEFAULTS: 6-stock $1M yearly covered calls without called_away / cc_reenter_after_rebuy (default rebuy, re-entry on: 0 re-entries here); split_handling roll (the default since 2026-11-09) rolls the NVDA option open over the 2024-06-10 10:1 split into its successor (stale: 1,679,860.88)",
+  "tags": [
+    "defaults"
+  ],
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "META",
+        "weight": 0.16666666666666666
+      }
+    ],
+    "start": "2024-02-01",
+    "capital": 1000000.0,
+    "rebalance": "yearly"
+  },
+  "options": {
+    "structure": "Covered call",
+    "call_delta": 0.15,
+    "take_profit_pct": 60.0,
+    "target_dte": 35,
+    "dte_min": 30,
+    "dte_max": 45,
+    "monthly_only": false,
+    "entry_freq": "weekly",
+    "exit_sessions_before_expiry": 0,
+    "commission": 1.0,
+    "premium": "pool",
+    "cc_underlyings": "all"
+  },
+  "expect": {
+    "final_equity": 1675992.07,
+    "cc_reentries": 0
+  }
+}

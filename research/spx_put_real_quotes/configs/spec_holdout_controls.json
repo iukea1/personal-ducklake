@@ -1,0 +1,188 @@
+{
+ "base": "base.json",
+ "runs": [
+  {
+   "name": "HOLDOUT_04_base",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.04,
+    "options.max_delta_miss": 0.02
+   }
+  },
+  {
+   "name": "HOLDOUT_08_base",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02
+   }
+  },
+  {
+   "name": "HOLDOUT_16_base",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04
+   }
+  },
+  {
+   "name": "HOLDOUT_25_base",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.25,
+    "options.max_delta_miss": 0.0625
+   }
+  },
+  {
+   "name": "HOLDOUT_32_base",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08
+   }
+  },
+  {
+   "name": "HOLDOUT_16_uroll",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    }
+   }
+  },
+  {
+   "name": "HOLDOUT_16_uroll+sl200",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "HOLDOUT_16_mart",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": null
+    }
+   }
+  },
+  {
+   "name": "HOLDOUT_16_anti",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.after_loss": {
+     "mode": "anti",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": null,
+     "max_steps": 3
+    }
+   }
+  },
+  {
+   "name": "HOLDOUT_16_cap35",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 1.000001,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": 1
+    }
+   }
+  },
+  {
+   "name": "HOLDOUT_16_s2",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.vix_steps": [
+     [
+      15,
+      0.1
+     ],
+     [
+      20,
+      0.15
+     ],
+     [
+      30,
+      0.2
+     ],
+     [
+      null,
+      0.25
+     ]
+    ]
+   }
+  }
+ ]
+}

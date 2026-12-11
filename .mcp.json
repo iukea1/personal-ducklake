@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "stock-lake": {
+      "type": "stdio",
+      "command": ".venv/bin/python",
+      "args": [
+        "mcp_lake.py"
+      ],
+      "env": {}
+    }
+  }
+}

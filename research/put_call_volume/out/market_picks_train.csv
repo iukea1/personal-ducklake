@@ -1,0 +1,2 @@
+kind,product,transform,state,h,window,n,n_state,share,mean_state,mean_all,effect,t_nw,t_boot,t_min,placebo_p95,beyond_placebo,hit_state,hit_all,p,bh_q
+primary,EQUITY,r10,high,21,TRAIN,2559,276,0.107855,0.011921,0.00447877,0.00744222,1.02735,0.940072,0.940072,0.0138196,False,0.764493,0.646346,0.347181,0.797038

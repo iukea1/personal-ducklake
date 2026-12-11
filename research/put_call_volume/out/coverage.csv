@@ -1,0 +1,9 @@
+input,first,last,sessions,why
+"Cboe put/call, SPX",2010-07-06,2026-12-04,4131,Cboe SPX series starts 2010-07-06
+"Cboe put/call, EQUITY",2003-10-17,2026-12-04,5819,Cboe archive starts 2003-10-17; ETF options included before 2012-06-11
+"Cboe put/call, TOTAL",2003-10-17,2026-12-04,5819,Cboe archive starts 2003-10-17; definition seams 2012-06-11 and 2019-10-07
+"Cboe put/call, INDEX",2003-10-17,2026-12-04,5820,Cboe archive starts 2003-10-17; ETF options included before 2012-06-11
+SPX index and VIX,2000-01-03,2026-12-04,6772,Price index only (no dividends): used for the put/call signal tests
+Ken French market and T-bill,2003-01-02,2026-09-30,5974,Ken French data lag about two months: strategy tests end there
+SPY total return,2016-01-04,2026-12-04,2747,No stock prices in the lake before 2016
+Option volume per stock (OPRA via Alpaca),2024-02-01,2026-12-04,713,Alpaca option history starts 2024-02-01

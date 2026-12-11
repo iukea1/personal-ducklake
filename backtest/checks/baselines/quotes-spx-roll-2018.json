@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "kind": "options",
+ "label": "check: quotes-spx-roll-2018",
+ "options": {
+  "ticker": "SPX",
+  "start": "2017-09-01",
+  "end": "2018-06-29",
+  "structure": "Short put",
+  "put_delta": 0.16,
+  "entry_freq": "monthly",
+  "target_dte": 45,
+  "dte_min": 35,
+  "dte_max": 55,
+  "monthly_only": false,
+  "exit_sessions_before_expiry": 0,
+  "take_profit_pct": null,
+  "sizing": "bp_pct",
+  "bp_pct": 0.3,
+  "max_bp_util": 0.6,
+  "capital": 1000000,
+  "margin_model": "pm",
+  "premium": "money_market",
+  "vix_steps": [
+   [
+    15,
+    0.2
+   ],
+   [
+    20,
+    0.3
+   ],
+   [
+    30,
+    0.4
+   ],
+   [
+    null,
+    0.5
+   ]
+  ],
+  "vix_tranche": 0.5,
+  "roll": {
+   "at_dte": 21,
+   "when": "unprofitable",
+   "target_dte": 45,
+   "dte_range": [
+    30,
+    60
+   ],
+   "same_strike": true
+  },
+  "pm_grid": {
+   "vol_shifts": [
+    0.0,
+    0.05
+   ],
+   "house_move": -0.15
+  },
+  "after_loss": {
+   "mode": "anti",
+   "factor": 2
+  },
+  "quotes": "optionsdx"
+ },
+ "name": "quotes-spx-roll-2018",
+ "description": "SPX quotes: same-strike roll (unprofitable at 21 DTE -> 45 DTE) with vix_steps, after_loss anti and the pm_grid margin (vendor IV +0/+5 vol, house -15%) through Feb 2018 (Volmageddon)",
+ "tags": [
+  "quotes"
+ ],
+ "expect": {
+  "final_equity": 1040041.84,
+  "trades": 9,
+  "rolls": 3,
+  "roll_credits": 78447.0,
+  "rolls_failed": 0,
+  "vix_sized_entries": 8,
+  "pm_settlements": 6,
+  "quote_spread_cost": 3253.5
+ }
+}

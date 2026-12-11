@@ -1,0 +1,9 @@
+kind,product,transform,state,h,window,control,n_state,effect,t_min
+primary,EQUITY,r10,high,21,TRAIN,vix_tercile_1,36,0.0229727,
+primary,EQUITY,r10,high,21,TRAIN,vix_tercile_2,95,0.0159458,
+primary,EQUITY,r10,high,21,TRAIN,vix_tercile_3,145,-0.00148125,
+primary,EQUITY,r10,high,21,TRAIN,seams_dropped,273,0.00838097,1.03749
+primary,EQUITY,r10,high,21,HOLDOUT,vix_tercile_1,28,-0.0207541,
+primary,EQUITY,r10,high,21,HOLDOUT,vix_tercile_2,63,-0.00762437,
+primary,EQUITY,r10,high,21,HOLDOUT,vix_tercile_3,317,-0.00361187,
+primary,EQUITY,r10,high,21,HOLDOUT,seams_dropped,389,-0.00316465,-0.522707

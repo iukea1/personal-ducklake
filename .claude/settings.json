@@ -1,0 +1,79 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__stock-lake__query",
+      "mcp__stock-lake__describe_table",
+      "mcp__stock-lake__list_tables",
+      "mcp__claude_ai_Claude_Docs__read",
+      "mcp__claude_ai_Claude_Docs__guide",
+      "mcp__claude_ai_Claude_Docs__query",
+      "mcp__claude_ai_Context7__query-docs",
+      "mcp__claude_ai_Context7__resolve-library-id",
+      "mcp__playwright-headless__browser_take_screenshot",
+      "mcp__playwright-headless__browser_wait_for",
+      "mcp__playwright-headless__browser_console_messages",
+      "mcp__github__pull_request_read",
+      "mcp__claude-artifacts__read_file",
+      "mcp__claude-artifacts__read_artifact",
+      "mcp__claude-artifacts__describe_type",
+      "mcp__claude-artifacts__guide",
+      "mcp__claude-artifacts__list_types",
+      "mcp__claude-artifacts__list_artifacts",
+      "Bash(git fetch)",
+      "Bash(git fetch *)",
+      "Bash(.venv/bin/python scripts/check_data.py)",
+      "Bash(.venv/bin/python scripts/check_data.py *)",
+      "Bash(.venv/bin/python .claude/skills/lake-query/scripts/lakecli.py *)",
+      "Bash(.venv/bin/python pipeline.py status)",
+      "Bash(tailscale status)",
+      "Bash(tailscale status *)",
+      "Bash(tailscale serve status)",
+      "Bash(crontab -l)",
+      "Bash(systemctl status *)",
+      "Bash(systemctl is-active *)",
+      "Bash(systemctl is-enabled *)",
+      "Bash(systemctl --user status *)",
+      "Bash(systemctl --user is-active *)",
+      "Bash(systemctl --user list-units *)",
+      "Bash(docker stats *)",
+      "Bash(docker compose ps *)",
+      "Bash(docker compose logs *)",
+      "Bash(.claude/skills/lake-ops/scripts/wait_job.sh *)",
+      "Bash(.venv/bin/python .claude/skills/lake-ops/scripts/status.py)",
+      "Bash(.venv/bin/python .claude/skills/lake-ops/scripts/status.py *)",
+      "Bash(.venv/bin/python .claude/skills/lake-ops/scripts/lake_size.py)",
+      "Bash(.venv/bin/python .claude/skills/lake-ops/scripts/lake_size.py *)",
+      "Bash(.venv/bin/python .claude/skills/lake-query/scripts/lakeduck.py *)",
+      "Bash(.claude/skills/lake-query/scripts/lakeduck.py *)",
+      "Bash(.venv/bin/python stock_lake/ops/dagster_state.py --busy)",
+      "Bash(.claude/skills/ship-change/scripts/ship.sh sync-main)",
+      "Bash(.claude/skills/ship-change/scripts/ship.sh paths)",
+      "Bash(docker compose -p lake-orch ps)",
+      "Bash(docker compose -p lake-orch ps *)",
+      "Bash(lake check *)",
+      "Bash(lake ops)",
+      "mcp__claude-artifacts__get_artifact",
+      "mcp__claude-artifacts__db_get",
+      "mcp__claude-artifacts__db_list",
+      "mcp__claude-artifacts__list_files",
+      "mcp__claude-artifacts__describe_capabilities",
+      "mcp__devtools-headless__take_screenshot",
+      "mcp__devtools-headless__list_console_messages",
+      "mcp__devtools-headless__list_network_requests"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard_bash.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+series,label,p_dd30,p_dd40,median_dd
+armA_grid,Arm A: always roll (base grid),0.9805,0.871,0.8346
+armB_grid,Arm B: roll losers same strike (base grid),0.9947,0.9493,0.8538
+armA_shock,Arm A (grid + IV shock),0.9767,0.8602,0.8051
+armB_shock,Arm B (grid + IV shock),0.9934,0.9168,0.8098
+spy_only,SPY only,0.6198,0.1032,0.3379
+ref_round3,SPY + round 3 base put rule (reference),0.9367,0.6929,0.6263

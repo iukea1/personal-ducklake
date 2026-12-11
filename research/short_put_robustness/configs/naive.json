@@ -1,0 +1,1 @@
+{"version": 1, "kind": "options", "label": "naive", "options": {"ticker": "SPY", "put_delta": 0.3, "target_dte": 45}}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "six-150k-buyhold",
+  "label": "check: six-150k-buyhold",
+  "description": "§4d the 6-stock portfolio without calls",
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.16666666666666666
+      },
+      {
+        "symbol": "META",
+        "weight": 0.16666666666666666
+      }
+    ],
+    "start": "2024-02-01",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest"
+  },
+  "options": null,
+  "expect": {
+    "final_equity": 288698.24,
+    "max_drawdown": -0.255
+  }
+}

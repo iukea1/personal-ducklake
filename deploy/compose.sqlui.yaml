@@ -1,0 +1,53 @@
+# sql-ui: the DuckDB UI SQL editor over the lake, read-only (stock_lake/sqlui.py). Same project and network as
+# compose.yaml, in its own file so it rolls on its own; release.sh starts it only when deploy/.env has SQLUI=1.
+#
+#   mkdir -p data/sqlui    # notebooks (ui.db); must exist and be owned by uid 1000 before the first start
+#   docker compose -p lake-orch -f deploy/compose.sqlui.yaml --env-file deploy/.env up -d --no-build sql-ui
+#   docker compose -p lake-orch -f deploy/compose.sqlui.yaml --env-file deploy/.env config -q   # validate (never plain `config`)
+#
+# The UI listens on localhost:4214 inside the container (loopback; the extension has no bind-address setting). The
+# Origin proxy in sqlui.py listens on :4213, published on ${SQLUI_BIND:-127.0.0.1}:4213. Tailnet: `tailscale serve
+# --bg --https=14213 http://127.0.0.1:4213`; SQLUI_ORIGINS must list that https origin. The frontend is fetched from
+# https://ui.duckdb.org through the UI server, so the container needs internet.
+name: lake-orch
+
+services:
+  sql-ui:
+    image: ${LAKE_IMAGE:-lake-markets:dev}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.lake
+    user: "1000:1000"
+    command: ["python", "-m", "stock_lake.sqlui"]
+    environment:
+      SQLUI_LISTEN: 0.0.0.0
+      SQLUI_PORT: "4213"
+      SQLUI_UI_PORT: "4214"
+      SQLUI_ORIGINS: ${SQLUI_ORIGINS:-https://lake-box.example.ts.net:14213}
+      SQLUI_MEMORY_LIMIT: ${SQLUI_MEMORY_LIMIT:-4GB}
+    volumes:
+      - ${LAKE_REPO:?set in deploy/.env}/.env:/app/.env:ro
+      - ${LAKE_REPO}/data/sqlui:/home/app/.duckdb/extension_data/ui
+    ports:
+      - "${SQLUI_BIND:-127.0.0.1}:${SQLUI_HOST_PORT:-4213}:4213"
+    networks: [lake-orch]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: ${SQLUI_MEM_LIMIT:-6g}
+    stop_grace_period: 20s
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:4213/info', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 50m
+        max-file: "3"
+
+networks:
+  lake-orch:
+    name: lake-orch

@@ -1,0 +1,300 @@
+@import 'tailwindcss';
+
+/* Theme tokens: neutral surfaces, one accent, green/red reserved for P&L. */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0d1016;
+  --panel: #141821;
+  --panel-2: #1a1f2a;
+  --raised: #202634;
+  --border: #262d3b;
+  --border-strong: #354055;
+  --text: #e6e9ef;
+  --muted: #9aa3b5;
+  --faint: #6b7487;
+  --accent: #6b8afd;
+  --accent-strong: #8aa2ff;
+  --accent-soft: rgba(107, 138, 253, 0.14);
+  --on-accent: #0b1020;
+  --pos: #34c77b;
+  --pos-soft: rgba(52, 199, 123, 0.14);
+  --neg: #f0596a;
+  --neg-soft: rgba(240, 89, 106, 0.14);
+  --warn: #e3a43b;
+  --bench: #8a93a6;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f5f8;
+  --panel: #ffffff;
+  --panel-2: #f7f8fb;
+  --raised: #eef0f5;
+  --border: #e1e4eb;
+  --border-strong: #c8cdd8;
+  --text: #151a24;
+  --muted: #5a6376;
+  --faint: #8790a2;
+  --accent: #3559e0;
+  --accent-strong: #2847c4;
+  --accent-soft: rgba(53, 89, 224, 0.1);
+  --on-accent: #ffffff;
+  --pos: #12894f;
+  --pos-soft: rgba(18, 137, 79, 0.1);
+  --neg: #d42f45;
+  --neg-soft: rgba(212, 47, 69, 0.09);
+  --warn: #b7780f;
+  --bench: #7d8597;
+  --shadow: 0 1px 2px rgba(20, 26, 36, 0.06), 0 8px 24px rgba(20, 26, 36, 0.06);
+}
+
+@theme {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-raised: var(--raised);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-pos: var(--pos);
+  --color-pos-soft: var(--pos-soft);
+  --color-neg: var(--neg);
+  --color-neg-soft: var(--neg-soft);
+  --color-warn: var(--warn);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+  --shadow-card: var(--shadow);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+  overflow-x: hidden;
+}
+#root {
+  min-height: 100dvh;
+}
+
+@layer base {
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  input:focus-visible,
+  select:focus-visible {
+    outline-offset: 0;
+  }
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+/* Scrollbars that fit both themes */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Range input: thin track with a filled part (--fill), large thumb for touch */
+input[type='range'].range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  background: transparent;
+  cursor: pointer;
+  --fill: 50%;
+}
+input[type='range'].range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 4px;
+  background: linear-gradient(to right, var(--accent) var(--fill), var(--border-strong) var(--fill));
+}
+input[type='range'].range::-moz-range-track {
+  height: 4px;
+  border-radius: 4px;
+  background: linear-gradient(to right, var(--accent) var(--fill), var(--border-strong) var(--fill));
+}
+input[type='range'].range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.12s ease;
+}
+input[type='range'].range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+}
+input[type='range'].range:active::-webkit-slider-thumb {
+  transform: scale(1.15);
+}
+input[type='range'].range:focus-visible {
+  outline: none;
+}
+input[type='range'].range:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+/* Dual range: two stacked inputs, only the thumbs take pointer events */
+.dual {
+  position: relative;
+  height: 28px;
+}
+.dual .track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 12px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--border-strong);
+}
+.dual .fill {
+  position: absolute;
+  top: 12px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--accent);
+}
+.dual input[type='range'] {
+  position: absolute;
+  inset: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  background: transparent;
+  pointer-events: none;
+}
+.dual input[type='range']::-webkit-slider-runnable-track {
+  background: transparent;
+  height: 4px;
+}
+.dual input[type='range']::-moz-range-track {
+  background: transparent;
+}
+.dual input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+.dual input[type='range']::-moz-range-thumb {
+  pointer-events: auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--panel);
+  border: 2px solid var(--accent);
+  cursor: pointer;
+}
+.dual input[type='range']:focus-visible {
+  outline: none;
+}
+.dual input[type='range']:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+/* Date inputs: tint the calendar icon in dark mode */
+:root[data-theme='dark'] input[type='date']::-webkit-calendar-picker-indicator {
+  filter: invert(0.8);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--raised) 0%, var(--panel-2) 40%, var(--raised) 80%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 8px;
+}
+
+@keyframes indet {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+.indeterminate {
+  position: relative;
+  overflow: hidden;
+}
+.indeterminate::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: currentColor;
+  opacity: 0.7;
+  border-radius: inherit;
+  animation: indet 1.3s ease-in-out infinite;
+}
+
+@keyframes fadein {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.fade-in {
+  animation: fadein 0.22s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

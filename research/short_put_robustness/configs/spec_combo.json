@@ -1,0 +1,49 @@
+{
+ "base": "base_train.json",
+ "runs": [
+  {
+   "name": "e0_slippage_2pct",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02
+   }
+  },
+  {
+   "name": "k2_slip2_close21",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "k3_slip2_contango",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "k4_slip2_close21_contango",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.02,
+    "options.exit_at_dte": 21,
+    "options.require_contango": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+# web-collector: the always-on push collector (web_collector/). Same project and network as compose.yaml, kept in its
+# own file so it rolls independently of the Dagster stack.
+#
+#   docker compose -p lake-orch -f deploy/compose.collector.yaml --env-file deploy/.env up -d --no-build web-collector
+#   docker compose -p lake-orch -f deploy/compose.collector.yaml --env-file deploy/.env config -q   # validate (never plain `config`)
+#
+# deploy/.env: COLLECTOR_IMAGE (lake-collector:<sha>, set by release.sh), WEB_INGEST_PG
+# (`host=<catalog-host> port=5432 dbname=web_ingest user=web_ingest`), WEB_INGEST_PGPASSWORD, COLLECTOR_KEYS
+# (`app:sha256hex,...` from `python -m web_collector.keys new APP`), optional COLLECTOR_BIND (default 127.0.0.1;
+# the LAN/tailnet address to expose it there), COLLECTOR_RATE / COLLECTOR_BURST (requests/s per key, default 50 / 100).
+name: lake-orch
+
+services:
+  web-collector:
+    image: ${COLLECTOR_IMAGE:-lake-collector:dev}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.collector
+    user: "1000:1000"
+    environment:
+      WEB_INGEST_PG: ${WEB_INGEST_PG:?set in deploy/.env}
+      WEB_INGEST_PGPASSWORD: ${WEB_INGEST_PGPASSWORD:?set in deploy/.env}
+      COLLECTOR_KEYS: ${COLLECTOR_KEYS:?set in deploy/.env}
+      COLLECTOR_RATE: ${COLLECTOR_RATE:-50}
+      COLLECTOR_BURST: ${COLLECTOR_BURST:-100}
+    ports:
+      - "${COLLECTOR_BIND:-127.0.0.1}:8780:8780"
+    networks: [lake-orch]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 50m
+        max-file: "3"
+
+networks:
+  lake-orch:
+    name: lake-orch

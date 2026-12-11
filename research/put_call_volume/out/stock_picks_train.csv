@@ -1,0 +1,2 @@
+kind,family,side,split,h,window,day_t_abn,event_abn,placebo_abn,n,n_dates,effect,t_date,t_month,t_min,matched_effect,matched_t_min,raw_effect,shuffle_obs,shuffle_p95
+primary,spread,call-put,vs_matched,5,TRAIN,,,,4675,,0.000851636,0.332824,0.333992,0.332824,,,,,0.00464072

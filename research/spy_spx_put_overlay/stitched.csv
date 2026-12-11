@@ -1,0 +1,7 @@
+sessions,cagr,max_drawdown,sharpe_excess,series,label,options_pnl_quotes,options_pnl_bars,margin_calls,eras,verdict
+2723,0.2294,-0.8346,0.645,armA_grid,Arm A: always roll (base grid),1483539.25,569529.2368,2,"bars, quotes",Drop
+2723,0.2073,-0.8538,0.6005,armB_grid,Arm B: roll losers same strike (base grid),848711.75,518858.2289,3,"bars, quotes",Drop
+2723,0.2138,-0.8051,0.6287,armA_shock,Arm A (grid + IV shock),1040286.25,523921.612,2,"bars, quotes",
+2723,0.2047,-0.8098,0.6014,armB_shock,Arm B (grid + IV shock),871637.0,457986.8083,2,"bars, quotes",
+2723,0.1432,-0.3379,0.7192,spy_only,SPY only,0.0,0.0,0,"bars, quotes",
+2723,0.196,-0.6263,0.6219,ref_round3,SPY + round 3 base put rule (reference),961832.75,265897.14,0,"bars, quotes",

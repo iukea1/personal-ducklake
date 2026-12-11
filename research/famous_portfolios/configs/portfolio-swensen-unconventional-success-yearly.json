@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "portfolio-swensen-unconventional-success-yearly",
+  "label": "Swensen (Unconventional Success), yearly",
+  "description": "VTI 30%, VEA 15%, VWO 5%, VNQ 20%, TIP 15%, IEF 15%, rebalanced yearly. Source: David Swensen, Unconventional Success (2005).",
+  "tags": [
+    "preset"
+  ],
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "VTI",
+        "weight": 0.3
+      },
+      {
+        "symbol": "VEA",
+        "weight": 0.15
+      },
+      {
+        "symbol": "VWO",
+        "weight": 0.05
+      },
+      {
+        "symbol": "VNQ",
+        "weight": 0.2
+      },
+      {
+        "symbol": "TIP",
+        "weight": 0.15
+      },
+      {
+        "symbol": "IEF",
+        "weight": 0.15
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest",
+    "universe": null
+  },
+  "options": null
+}

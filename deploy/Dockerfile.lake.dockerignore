@@ -1,0 +1,16 @@
+# Used only with `-f deploy/Dockerfile.lake` (BuildKit reads <Dockerfile>.dockerignore before the context's own).
+# The context is a `git archive` export, so these are guards: nothing here belongs in the run image.
+.git
+.env
+.env.*
+**/.env
+data
+.venv
+backtest
+.claude
+private_notes
+tests
+**/__pycache__
+**/*.pyc
+.mcp.json
+research/

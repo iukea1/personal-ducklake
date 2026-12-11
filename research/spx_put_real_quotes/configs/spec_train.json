@@ -1,0 +1,666 @@
+{
+ "base": "base.json",
+ "runs": [
+  {
+   "name": "TRAIN_04_base",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.04,
+    "options.max_delta_miss": 0.02
+   }
+  },
+  {
+   "name": "TRAIN_08_base",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02
+   }
+  },
+  {
+   "name": "TRAIN_16_base",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04
+   }
+  },
+  {
+   "name": "TRAIN_25_base",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.25,
+    "options.max_delta_miss": 0.0625
+   }
+  },
+  {
+   "name": "TRAIN_32_base",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08
+   }
+  },
+  {
+   "name": "TRAIN_08_notp",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.take_profit_pct": null
+   }
+  },
+  {
+   "name": "TRAIN_08_tp25",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.take_profit_pct": 25.0
+   }
+  },
+  {
+   "name": "TRAIN_08_tp75",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.take_profit_pct": 75.0
+   }
+  },
+  {
+   "name": "TRAIN_08_sl200",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "TRAIN_08_sl300",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.stop_loss_pct": 200.0
+   }
+  },
+  {
+   "name": "TRAIN_08_uroll",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    }
+   }
+  },
+  {
+   "name": "TRAIN_08_uroll+sl200",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "TRAIN_08_mart",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": null
+    }
+   }
+  },
+  {
+   "name": "TRAIN_08_anti",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.after_loss": {
+     "mode": "anti",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": null,
+     "max_steps": 3
+    }
+   }
+  },
+  {
+   "name": "TRAIN_08_cap35",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 1.000001,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": 1
+    }
+   }
+  },
+  {
+   "name": "TRAIN_08_w05",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.structure": "Put credit spread",
+    "options.wing_mode": "delta",
+    "options.wing_delta": 0.05
+   }
+  },
+  {
+   "name": "TRAIN_08_s2",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.vix_steps": [
+     [
+      15,
+      0.1
+     ],
+     [
+      20,
+      0.15
+     ],
+     [
+      30,
+      0.2
+     ],
+     [
+      null,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "name": "TRAIN_16_notp",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null
+   }
+  },
+  {
+   "name": "TRAIN_16_tp25",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": 25.0
+   }
+  },
+  {
+   "name": "TRAIN_16_tp75",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": 75.0
+   }
+  },
+  {
+   "name": "TRAIN_16_sl200",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "TRAIN_16_sl300",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.stop_loss_pct": 200.0
+   }
+  },
+  {
+   "name": "TRAIN_16_uroll",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    }
+   }
+  },
+  {
+   "name": "TRAIN_16_uroll+sl200",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "TRAIN_16_mart",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": null
+    }
+   }
+  },
+  {
+   "name": "TRAIN_16_anti",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.after_loss": {
+     "mode": "anti",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": null,
+     "max_steps": 3
+    }
+   }
+  },
+  {
+   "name": "TRAIN_16_cap35",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 1.000001,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": 1
+    }
+   }
+  },
+  {
+   "name": "TRAIN_16_w05",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_mode": "delta",
+    "options.wing_delta": 0.05
+   }
+  },
+  {
+   "name": "TRAIN_16_s2",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.vix_steps": [
+     [
+      15,
+      0.1
+     ],
+     [
+      20,
+      0.15
+     ],
+     [
+      30,
+      0.2
+     ],
+     [
+      null,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "name": "TRAIN_32_notp",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.take_profit_pct": null
+   }
+  },
+  {
+   "name": "TRAIN_32_tp25",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.take_profit_pct": 25.0
+   }
+  },
+  {
+   "name": "TRAIN_32_tp75",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.take_profit_pct": 75.0
+   }
+  },
+  {
+   "name": "TRAIN_32_sl200",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "TRAIN_32_sl300",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.stop_loss_pct": 200.0
+   }
+  },
+  {
+   "name": "TRAIN_32_uroll",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    }
+   }
+  },
+  {
+   "name": "TRAIN_32_uroll+sl200",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0
+   }
+  },
+  {
+   "name": "TRAIN_32_mart",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": null
+    }
+   }
+  },
+  {
+   "name": "TRAIN_32_anti",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.after_loss": {
+     "mode": "anti",
+     "factor": 2.0,
+     "reset": "win",
+     "cap_bp": null,
+     "max_steps": 3
+    }
+   }
+  },
+  {
+   "name": "TRAIN_32_cap35",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.after_loss": {
+     "mode": "martingale",
+     "factor": 1.000001,
+     "reset": "win",
+     "cap_bp": 0.35,
+     "max_steps": 1
+    }
+   }
+  },
+  {
+   "name": "TRAIN_32_w05",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.structure": "Put credit spread",
+    "options.wing_mode": "delta",
+    "options.wing_delta": 0.05
+   }
+  },
+  {
+   "name": "TRAIN_32_s2",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.32,
+    "options.max_delta_miss": 0.08,
+    "options.vix_steps": [
+     [
+      15,
+      0.1
+     ],
+     [
+      20,
+      0.15
+     ],
+     [
+      30,
+      0.2
+     ],
+     [
+      null,
+      0.25
+     ]
+    ]
+   }
+  }
+ ]
+}

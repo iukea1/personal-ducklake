@@ -1,0 +1,25 @@
+version,exdiv_excluded,window,placebo,n,spread_pp,t_min,shuffle_p95_pp
+"A: return_tr, all jumps kept",True,TRAIN,quintile-matched (pre-registered design),4982,0.35431,1.21278,0.493671
+"A: return_tr, all jumps kept",True,TRAIN,nearest-move,5058,0.24871,0.832111,0.511521
+"A: return_tr, all jumps kept",True,TRAIN,random,5058,0.11982,0.412069,0.512468
+"A: return_tr, all jumps kept",True,HOLDOUT,quintile-matched (pre-registered design),6486,-0.265007,-0.669197,0.594538
+"A: return_tr, all jumps kept",True,HOLDOUT,nearest-move,6583,-0.234407,-0.643473,0.613098
+"A: return_tr, all jumps kept",True,HOLDOUT,random,6583,-0.267837,-0.749954,0.655205
+"A: return_tr, all jumps kept",False,TRAIN,quintile-matched (pre-registered design),5530,0.204112,0.786332,0.491655
+"A: return_tr, all jumps kept",False,TRAIN,nearest-move,5588,0.182499,0.688931,0.472396
+"A: return_tr, all jumps kept",False,TRAIN,random,5588,0.074208,0.272084,0.477084
+"A: return_tr, all jumps kept",False,HOLDOUT,quintile-matched (pre-registered design),7217,-0.322975,-1.00053,0.562716
+"A: return_tr, all jumps kept",False,HOLDOUT,nearest-move,7300,-0.295763,-0.862582,0.514624
+"A: return_tr, all jumps kept",False,HOLDOUT,random,7300,-0.468907,-1.17235,0.576076
+B: uncorroborated jumps dropped,True,TRAIN,quintile-matched (pre-registered design),4946,0.31917,1.05781,0.513332
+B: uncorroborated jumps dropped,True,TRAIN,nearest-move,5021,0.316838,1.19808,0.512329
+B: uncorroborated jumps dropped,True,TRAIN,random,5021,0.0538226,0.20835,0.493999
+B: uncorroborated jumps dropped,True,HOLDOUT,quintile-matched (pre-registered design),6430,-0.305046,-1.11572,0.56572
+B: uncorroborated jumps dropped,True,HOLDOUT,nearest-move,6526,-0.103618,-0.386873,0.566301
+B: uncorroborated jumps dropped,True,HOLDOUT,random,6526,-0.13612,-0.430273,0.576722
+B: uncorroborated jumps dropped,False,TRAIN,quintile-matched (pre-registered design),5496,0.255745,1.02998,0.465989
+B: uncorroborated jumps dropped,False,TRAIN,nearest-move,5551,0.250269,1.03858,0.450185
+B: uncorroborated jumps dropped,False,TRAIN,random,5551,0.17157,0.70343,0.458424
+B: uncorroborated jumps dropped,False,HOLDOUT,quintile-matched (pre-registered design),7167,-0.187959,-0.739941,0.471506
+B: uncorroborated jumps dropped,False,HOLDOUT,nearest-move,7243,-0.162769,-0.638773,0.499691
+B: uncorroborated jumps dropped,False,HOLDOUT,random,7243,-0.282667,-1.05481,0.510184

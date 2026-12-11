@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "portfolio-talmud-1-3s-yearly",
+  "label": "Talmud 1/3s, yearly",
+  "description": "VTI, VNQ and BND at 1/3 each, rebalanced yearly. Source: Babylonian Talmud, Bava Metzia 42a (Roger Gibson's Talmud portfolio).",
+  "tags": [
+    "preset"
+  ],
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "VTI",
+        "weight": 0.3333333333333333
+      },
+      {
+        "symbol": "VNQ",
+        "weight": 0.3333333333333333
+      },
+      {
+        "symbol": "BND",
+        "weight": 0.3333333333333333
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest",
+    "universe": null
+  },
+  "options": null
+}

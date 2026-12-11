@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "portfolio-magic-formula-top-30-yearly",
+  "label": "Magic formula: top 30 (yearly)",
+  "description": "Greenblatt's magic formula: each January, the 30 best combined ranks of earnings yield (EBIT / enterprise value) and return on capital (EBIT / (net working capital + net fixed assets)) among the 500 largest by market cap, financials and utilities excluded, from 10-K figures filed before the date (The Little Book That Beats the Market, 2005).",
+  "tags": [
+    "preset"
+  ],
+  "portfolio": {
+    "holdings": [],
+    "start": "2017-01-03",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest",
+    "universe": {
+      "screen": "magic_formula",
+      "n": 30,
+      "rebalance": "yearly",
+      "weighting": "equal",
+      "exclude": [],
+      "min_price": 5.0,
+      "lookback": 63,
+      "min_option_volume": 1000.0,
+      "delisting_returns": true,
+      "hold_days": 90,
+      "latency": "filing",
+      "base_n": 500,
+      "min_fscore": 8
+    }
+  },
+  "options": null
+}

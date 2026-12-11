@@ -1,0 +1,23 @@
+[project]
+name = "stock-lake-backtest"
+version = "0.1.0"
+description = "NautilusTrader backtests over the stock-lake DuckLake (read-only)"
+requires-python = ">=3.12"
+dependencies = [
+    "nautilus_trader==1.231.0",
+    "duckdb==2.0.1",
+    "pandas>=2.3.3,<4",
+    "pyarrow",
+    "python-dotenv",
+    "scipy>=1.18.1",
+    "fastapi>=0.162.2",
+    "uvicorn>=0.54.0",
+    "anthropic>=2.6.0",
+    "quantstats>=0.0.86",
+]
+
+[tool.uv]
+package = false
+# nautilus-trader 1.231.0 pins fsspec==2026.2.0, which has a high-severity advisory (ReferenceFileSystem template
+# injection, fixed in 2026.6.0; Dependabot alert 3). Drop this once nautilus allows a fixed fsspec.
+override-dependencies = ["fsspec>=2026.6.0"]

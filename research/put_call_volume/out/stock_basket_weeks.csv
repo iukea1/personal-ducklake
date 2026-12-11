@@ -1,0 +1,569 @@
+window,form,week,net,cum
+TRAIN,long call-led - SPY,2024-02-26,-0.00452598,0.995474
+TRAIN,long call-led - SPY,2024-03-04,-0.0148517,0.98069
+TRAIN,long call-led - SPY,2024-03-11,-0.00800264,0.972841
+TRAIN,long call-led - SPY,2024-03-18,0.0120486,0.984563
+TRAIN,long call-led - SPY,2024-03-25,-0.0195135,0.965351
+TRAIN,long call-led - SPY,2024-04-01,-0.0201551,0.945894
+TRAIN,long call-led - SPY,2024-04-08,-0.00956638,0.936845
+TRAIN,long call-led - SPY,2024-04-15,-0.0077564,0.929578
+TRAIN,long call-led - SPY,2024-04-22,-0.0180206,0.912827
+TRAIN,long call-led - SPY,2024-04-29,-0.00959568,0.904068
+TRAIN,long call-led - SPY,2024-05-06,-0.0227191,0.883528
+TRAIN,long call-led - SPY,2024-05-13,-0.0201114,0.865759
+TRAIN,long call-led - SPY,2024-05-20,-0.0122465,0.855157
+TRAIN,long call-led - SPY,2024-05-27,-0.0222364,0.836141
+TRAIN,long call-led - SPY,2024-06-03,-0.0466003,0.797177
+TRAIN,long call-led - SPY,2024-06-10,0.0028322,0.799434
+TRAIN,long call-led - SPY,2024-06-17,-0.00661888,0.794143
+TRAIN,long call-led - SPY,2024-06-24,-0.030705,0.769759
+TRAIN,long call-led - SPY,2024-07-01,-0.0285299,0.747798
+TRAIN,long call-led - SPY,2024-07-08,-0.00696749,0.742587
+TRAIN,long call-led - SPY,2024-07-15,0.00998219,0.75
+TRAIN,long call-led - SPY,2024-07-22,-0.00486679,0.74635
+TRAIN,long call-led - SPY,2024-07-29,-0.00556468,0.742197
+TRAIN,long call-led - SPY,2024-08-05,-0.00268553,0.740204
+TRAIN,long call-led - SPY,2024-08-12,-0.00573815,0.735956
+TRAIN,long call-led - SPY,2024-08-19,-0.0271051,0.716008
+TRAIN,long call-led - SPY,2024-08-26,-0.019804,0.701828
+TRAIN,long call-led - SPY,2024-09-02,0.00498789,0.705329
+TRAIN,long call-led - SPY,2024-09-09,-0.014791,0.694896
+TRAIN,long call-led - SPY,2024-09-16,0.01919,0.708231
+TRAIN,long call-led - SPY,2024-09-23,0.0138062,0.718009
+TRAIN,long call-led - SPY,2024-09-30,-0.0562131,0.677648
+TRAIN,long call-led - SPY,2024-10-07,-0.00189483,0.676364
+TRAIN,long call-led - SPY,2024-10-14,0.0138733,0.685747
+TRAIN,long call-led - SPY,2024-10-21,-0.0107445,0.678379
+TRAIN,long call-led - SPY,2024-10-28,-0.0141557,0.668776
+TRAIN,long call-led - SPY,2024-11-04,-0.0153082,0.658538
+TRAIN,long call-led - SPY,2024-11-11,0.050368,0.691708
+TRAIN,long call-led - SPY,2024-11-18,-0.0135119,0.682361
+TRAIN,long call-led - SPY,2024-11-25,-0.00806701,0.676857
+TRAIN,long call-led - SPY,2024-12-02,-0.0329104,0.654581
+TRAIN,long call-led - SPY,2024-12-09,-0.0221521,0.640081
+TRAIN,long call-led - SPY,2024-12-16,0.00722061,0.644703
+TRAIN,long call-led - SPY,2024-12-23,0.0188456,0.656852
+TRAIN,long call-led - SPY,2024-12-30,-0.00699101,0.65226
+TRAIN,long call-led - SPY,2025-01-06,-0.024555,0.636244
+TRAIN,long call-led - SPY,2025-01-13,-0.00852245,0.630822
+TRAIN,long call-led - SPY,2025-01-20,-0.0138887,0.62206
+TRAIN,long call-led - SPY,2025-01-27,0.00911695,0.627732
+TRAIN,long call-led - SPY,2025-02-03,0.0074056,0.63238
+TRAIN,long call-led - SPY,2025-02-10,-0.0214466,0.618818
+TRAIN,long call-led - SPY,2025-02-17,-0.0204354,0.606172
+TRAIN,long call-led - SPY,2025-02-24,0.0187037,0.61751
+TRAIN,long call-led - SPY,2025-03-03,0.0299802,0.636023
+TRAIN,long call-led - SPY,2025-03-10,0.0135321,0.64463
+TRAIN,long call-led - SPY,2025-03-17,-0.00751827,0.639783
+TRAIN,long call-led - SPY,2025-03-24,-0.0108248,0.632858
+TRAIN,long call-led - SPY,2025-03-31,-0.0340339,0.611319
+TRAIN,long call-led - SPY,2025-04-07,0.0251744,0.626709
+TRAIN,long call-led - SPY,2025-04-14,-0.0314816,0.606979
+TRAIN,long call-led - SPY,2025-04-21,-0.0225358,0.5933
+TRAIN,long call-led - SPY,2025-04-28,0.0356947,0.614478
+TRAIN,long call-led - SPY,2025-05-05,0.00203201,0.615726
+TRAIN,long call-led - SPY,2025-05-12,-0.0163414,0.605665
+TRAIN,long call-led - SPY,2025-05-19,-0.0273998,0.589069
+TRAIN,long call-led - SPY,2025-05-26,0.0428121,0.614289
+TRAIN,long call-led - SPY,2025-06-02,0.0067606,0.618442
+TRAIN,long call-led - SPY,2025-06-09,-0.0176464,0.607528
+TRAIN,long call-led - SPY,2025-06-16,-0.0162917,0.597631
+TRAIN,long call-led - SPY,2025-06-23,0.0160011,0.607194
+TRAIN,long call-led - SPY,2025-06-30,9.46205e-05,0.607251
+TRAIN,short put-led vs SPY,2024-02-26,-0.0155167,0.984483
+TRAIN,short put-led vs SPY,2024-03-04,0.0187434,1.00294
+TRAIN,short put-led vs SPY,2024-03-11,0.0202953,1.02329
+TRAIN,short put-led vs SPY,2024-03-18,-0.0063917,1.01675
+TRAIN,short put-led vs SPY,2024-03-25,-0.0289766,0.987288
+TRAIN,short put-led vs SPY,2024-04-01,0.0188911,1.00594
+TRAIN,short put-led vs SPY,2024-04-08,-0.0379236,0.96779
+TRAIN,short put-led vs SPY,2024-04-15,-0.0133152,0.954904
+TRAIN,short put-led vs SPY,2024-04-22,-0.00250253,0.952514
+TRAIN,short put-led vs SPY,2024-04-29,-0.0183981,0.93499
+TRAIN,short put-led vs SPY,2024-05-06,-0.0152735,0.920709
+TRAIN,short put-led vs SPY,2024-05-13,0.0246859,0.943438
+TRAIN,short put-led vs SPY,2024-05-20,-0.00999043,0.934012
+TRAIN,short put-led vs SPY,2024-05-27,0.0309766,0.962945
+TRAIN,short put-led vs SPY,2024-06-03,0.0421794,1.00356
+TRAIN,short put-led vs SPY,2024-06-10,0.0109316,1.01453
+TRAIN,short put-led vs SPY,2024-06-17,0.0122821,1.02699
+TRAIN,short put-led vs SPY,2024-06-24,0.0132406,1.04059
+TRAIN,short put-led vs SPY,2024-07-01,-0.0273814,1.0121
+TRAIN,short put-led vs SPY,2024-07-08,-0.020884,0.990961
+TRAIN,short put-led vs SPY,2024-07-15,-0.0190479,0.972085
+TRAIN,short put-led vs SPY,2024-07-22,-0.00191566,0.970223
+TRAIN,short put-led vs SPY,2024-07-29,0.0153175,0.985085
+TRAIN,short put-led vs SPY,2024-08-05,-0.00945914,0.975766
+TRAIN,short put-led vs SPY,2024-08-12,-0.0271376,0.949287
+TRAIN,short put-led vs SPY,2024-08-19,0.0184043,0.966758
+TRAIN,short put-led vs SPY,2024-08-26,-0.00575437,0.961194
+TRAIN,short put-led vs SPY,2024-09-02,-0.0269181,0.935321
+TRAIN,short put-led vs SPY,2024-09-09,-0.017214,0.91922
+TRAIN,short put-led vs SPY,2024-09-16,-0.0185907,0.902131
+TRAIN,short put-led vs SPY,2024-09-23,-0.00699721,0.895819
+TRAIN,short put-led vs SPY,2024-09-30,0.0271453,0.920136
+TRAIN,short put-led vs SPY,2024-10-07,-0.00218775,0.918123
+TRAIN,short put-led vs SPY,2024-10-14,-0.017103,0.902421
+TRAIN,short put-led vs SPY,2024-10-21,-0.021622,0.882908
+TRAIN,short put-led vs SPY,2024-10-28,0.0073311,0.889381
+TRAIN,short put-led vs SPY,2024-11-04,0.00380653,0.892767
+TRAIN,short put-led vs SPY,2024-11-11,-0.0414682,0.855745
+TRAIN,short put-led vs SPY,2024-11-18,0.0168545,0.870168
+TRAIN,short put-led vs SPY,2024-11-25,-0.0554243,0.82194
+TRAIN,short put-led vs SPY,2024-12-02,0.016534,0.83553
+TRAIN,short put-led vs SPY,2024-12-09,-0.00699605,0.829684
+TRAIN,short put-led vs SPY,2024-12-16,-0.0260953,0.808033
+TRAIN,short put-led vs SPY,2024-12-23,-0.0481198,0.769151
+TRAIN,short put-led vs SPY,2024-12-30,-0.00811754,0.762907
+TRAIN,short put-led vs SPY,2025-01-06,-0.0475754,0.726612
+TRAIN,short put-led vs SPY,2025-01-13,0.000806291,0.727198
+TRAIN,short put-led vs SPY,2025-01-20,-0.00423275,0.724119
+TRAIN,short put-led vs SPY,2025-01-27,-0.010764,0.716325
+TRAIN,short put-led vs SPY,2025-02-03,-0.0102531,0.708981
+TRAIN,short put-led vs SPY,2025-02-10,-0.00616375,0.704611
+TRAIN,short put-led vs SPY,2025-02-17,0.0157853,0.715733
+TRAIN,short put-led vs SPY,2025-02-24,-0.0288364,0.695094
+TRAIN,short put-led vs SPY,2025-03-03,-0.0279385,0.675674
+TRAIN,short put-led vs SPY,2025-03-10,-0.0124147,0.667286
+TRAIN,short put-led vs SPY,2025-03-17,0.0298383,0.687196
+TRAIN,short put-led vs SPY,2025-03-24,0.00302484,0.689275
+TRAIN,short put-led vs SPY,2025-03-31,0.0151387,0.69971
+TRAIN,short put-led vs SPY,2025-04-07,-0.0306558,0.67826
+TRAIN,short put-led vs SPY,2025-04-14,0.0145963,0.68816
+TRAIN,short put-led vs SPY,2025-04-21,-0.00697524,0.68336
+TRAIN,short put-led vs SPY,2025-04-28,0.00193544,0.684682
+TRAIN,short put-led vs SPY,2025-05-05,-0.000125016,0.684597
+TRAIN,short put-led vs SPY,2025-05-12,-0.00188138,0.683309
+TRAIN,short put-led vs SPY,2025-05-19,-0.0050633,0.679849
+TRAIN,short put-led vs SPY,2025-05-26,-0.0345018,0.656393
+TRAIN,short put-led vs SPY,2025-06-02,-0.00299519,0.654427
+TRAIN,short put-led vs SPY,2025-06-09,-0.012197,0.646445
+TRAIN,short put-led vs SPY,2025-06-16,-0.02115,0.632772
+TRAIN,short put-led vs SPY,2025-06-23,-0.0210209,0.619471
+TRAIN,short put-led vs SPY,2025-06-30,-0.0222936,0.605661
+TRAIN,long all spikes - SPY (unfiltered),2024-02-26,-0.010693,0.989307
+TRAIN,long all spikes - SPY (unfiltered),2024-03-04,-0.0244029,0.965165
+TRAIN,long all spikes - SPY (unfiltered),2024-03-11,-0.00808657,0.95736
+TRAIN,long all spikes - SPY (unfiltered),2024-03-18,-0.00218235,0.955271
+TRAIN,long all spikes - SPY (unfiltered),2024-03-25,-0.0104899,0.94525
+TRAIN,long all spikes - SPY (unfiltered),2024-04-01,-0.0292714,0.917581
+TRAIN,long all spikes - SPY (unfiltered),2024-04-08,0.00688657,0.9239
+TRAIN,long all spikes - SPY (unfiltered),2024-04-15,0.00318408,0.926842
+TRAIN,long all spikes - SPY (unfiltered),2024-04-22,-0.00788777,0.919531
+TRAIN,long all spikes - SPY (unfiltered),2024-04-29,-0.00191461,0.917771
+TRAIN,long all spikes - SPY (unfiltered),2024-05-06,-0.00229916,0.915661
+TRAIN,long all spikes - SPY (unfiltered),2024-05-13,-0.0192729,0.898013
+TRAIN,long all spikes - SPY (unfiltered),2024-05-20,-0.011804,0.887413
+TRAIN,long all spikes - SPY (unfiltered),2024-05-27,-0.0182123,0.871251
+TRAIN,long all spikes - SPY (unfiltered),2024-06-03,-0.0313546,0.843934
+TRAIN,long all spikes - SPY (unfiltered),2024-06-10,-0.0112549,0.834435
+TRAIN,long all spikes - SPY (unfiltered),2024-06-17,-0.0124371,0.824057
+TRAIN,long all spikes - SPY (unfiltered),2024-06-24,-0.0125293,0.813732
+TRAIN,long all spikes - SPY (unfiltered),2024-07-01,0.0043937,0.817308
+TRAIN,long all spikes - SPY (unfiltered),2024-07-08,0.0026599,0.819482
+TRAIN,long all spikes - SPY (unfiltered),2024-07-15,0.00527992,0.823808
+TRAIN,long all spikes - SPY (unfiltered),2024-07-22,-0.0130179,0.813084
+TRAIN,long all spikes - SPY (unfiltered),2024-07-29,-0.022483,0.794804
+TRAIN,long all spikes - SPY (unfiltered),2024-08-05,-5.65489e-05,0.794759
+TRAIN,long all spikes - SPY (unfiltered),2024-08-12,-0.00425134,0.79138
+TRAIN,long all spikes - SPY (unfiltered),2024-08-19,-0.0292348,0.768244
+TRAIN,long all spikes - SPY (unfiltered),2024-08-26,-0.0243536,0.749535
+TRAIN,long all spikes - SPY (unfiltered),2024-09-02,0.000380199,0.74982
+TRAIN,long all spikes - SPY (unfiltered),2024-09-09,-0.00438912,0.746528
+TRAIN,long all spikes - SPY (unfiltered),2024-09-16,0.00886636,0.753147
+TRAIN,long all spikes - SPY (unfiltered),2024-09-23,0.0238354,0.771099
+TRAIN,long all spikes - SPY (unfiltered),2024-09-30,-0.0526824,0.730476
+TRAIN,long all spikes - SPY (unfiltered),2024-10-07,-0.00359642,0.727849
+TRAIN,long all spikes - SPY (unfiltered),2024-10-14,0.00875397,0.73422
+TRAIN,long all spikes - SPY (unfiltered),2024-10-21,-0.00651324,0.729438
+TRAIN,long all spikes - SPY (unfiltered),2024-10-28,-0.00390666,0.726588
+TRAIN,long all spikes - SPY (unfiltered),2024-11-04,-0.0257297,0.707893
+TRAIN,long all spikes - SPY (unfiltered),2024-11-11,0.0503031,0.743503
+TRAIN,long all spikes - SPY (unfiltered),2024-11-18,-0.0270392,0.723399
+TRAIN,long all spikes - SPY (unfiltered),2024-11-25,-0.00192802,0.722004
+TRAIN,long all spikes - SPY (unfiltered),2024-12-02,-0.0267581,0.702685
+TRAIN,long all spikes - SPY (unfiltered),2024-12-09,-0.0272429,0.683542
+TRAIN,long all spikes - SPY (unfiltered),2024-12-16,0.0181728,0.695963
+TRAIN,long all spikes - SPY (unfiltered),2024-12-23,0.0226104,0.711699
+TRAIN,long all spikes - SPY (unfiltered),2024-12-30,-0.00597373,0.707448
+TRAIN,long all spikes - SPY (unfiltered),2025-01-06,0.000879895,0.70807
+TRAIN,long all spikes - SPY (unfiltered),2025-01-13,-0.0128973,0.698938
+TRAIN,long all spikes - SPY (unfiltered),2025-01-20,0.0058326,0.703015
+TRAIN,long all spikes - SPY (unfiltered),2025-01-27,0.0156531,0.714019
+TRAIN,long all spikes - SPY (unfiltered),2025-02-03,0.0086245,0.720177
+TRAIN,long all spikes - SPY (unfiltered),2025-02-10,-0.0377083,0.693021
+TRAIN,long all spikes - SPY (unfiltered),2025-02-17,-0.0337216,0.669651
+TRAIN,long all spikes - SPY (unfiltered),2025-02-24,0.00312453,0.671743
+TRAIN,long all spikes - SPY (unfiltered),2025-03-03,0.0232448,0.687358
+TRAIN,long all spikes - SPY (unfiltered),2025-03-10,0.00648695,0.691817
+TRAIN,long all spikes - SPY (unfiltered),2025-03-17,-0.0294344,0.671453
+TRAIN,long all spikes - SPY (unfiltered),2025-03-24,-0.0128661,0.662814
+TRAIN,long all spikes - SPY (unfiltered),2025-03-31,-0.0279226,0.644307
+TRAIN,long all spikes - SPY (unfiltered),2025-04-07,0.0258619,0.66097
+TRAIN,long all spikes - SPY (unfiltered),2025-04-14,-0.0230011,0.645767
+TRAIN,long all spikes - SPY (unfiltered),2025-04-21,-0.00961105,0.63956
+TRAIN,long all spikes - SPY (unfiltered),2025-04-28,0.018584,0.651446
+TRAIN,long all spikes - SPY (unfiltered),2025-05-05,-0.00467916,0.648398
+TRAIN,long all spikes - SPY (unfiltered),2025-05-12,0.000649049,0.648819
+TRAIN,long all spikes - SPY (unfiltered),2025-05-19,-0.023984,0.633257
+TRAIN,long all spikes - SPY (unfiltered),2025-05-26,0.024652,0.648868
+TRAIN,long all spikes - SPY (unfiltered),2025-06-02,-0.000817219,0.648338
+TRAIN,long all spikes - SPY (unfiltered),2025-06-09,-0.012059,0.64052
+TRAIN,long all spikes - SPY (unfiltered),2025-06-16,-0.00461198,0.637566
+TRAIN,long all spikes - SPY (unfiltered),2025-06-23,0.00988011,0.643865
+TRAIN,long all spikes - SPY (unfiltered),2025-06-30,0.0184102,0.655719
+TRAIN,long call-led / short put-led,2024-02-26,-0.0200426,0.979957
+TRAIN,long call-led / short put-led,2024-03-04,0.00389165,0.983771
+TRAIN,long call-led / short put-led,2024-03-11,0.0122927,0.995864
+TRAIN,long call-led / short put-led,2024-03-18,0.00565686,1.0015
+TRAIN,long call-led / short put-led,2024-03-25,-0.04849,0.952935
+TRAIN,long call-led / short put-led,2024-04-01,-0.00126404,0.95173
+TRAIN,long call-led / short put-led,2024-04-08,-0.04749,0.906533
+TRAIN,long call-led / short put-led,2024-04-15,-0.0210716,0.887431
+TRAIN,long call-led / short put-led,2024-04-22,-0.0205231,0.869218
+TRAIN,long call-led / short put-led,2024-04-29,-0.0279937,0.844885
+TRAIN,long call-led / short put-led,2024-05-06,-0.0379926,0.812786
+TRAIN,long call-led / short put-led,2024-05-13,0.00457442,0.816504
+TRAIN,long call-led / short put-led,2024-05-20,-0.0222369,0.798347
+TRAIN,long call-led / short put-led,2024-05-27,0.00874016,0.805325
+TRAIN,long call-led / short put-led,2024-06-03,-0.00442091,0.801765
+TRAIN,long call-led / short put-led,2024-06-10,0.0137638,0.8128
+TRAIN,long call-led / short put-led,2024-06-17,0.00566325,0.817403
+TRAIN,long call-led / short put-led,2024-06-24,-0.0174645,0.803128
+TRAIN,long call-led / short put-led,2024-07-01,-0.0559113,0.758224
+TRAIN,long call-led / short put-led,2024-07-08,-0.0278515,0.737106
+TRAIN,long call-led / short put-led,2024-07-15,-0.00906573,0.730424
+TRAIN,long call-led / short put-led,2024-07-22,-0.00678246,0.72547
+TRAIN,long call-led / short put-led,2024-07-29,0.00975286,0.732545
+TRAIN,long call-led / short put-led,2024-08-05,-0.0121447,0.723648
+TRAIN,long call-led / short put-led,2024-08-12,-0.0328757,0.699858
+TRAIN,long call-led / short put-led,2024-08-19,-0.0087008,0.693769
+TRAIN,long call-led / short put-led,2024-08-26,-0.0255583,0.676037
+TRAIN,long call-led / short put-led,2024-09-02,-0.0219302,0.661211
+TRAIN,long call-led / short put-led,2024-09-09,-0.032005,0.640049
+TRAIN,long call-led / short put-led,2024-09-16,0.000599348,0.640433
+TRAIN,long call-led / short put-led,2024-09-23,0.006809,0.644794
+TRAIN,long call-led / short put-led,2024-09-30,-0.0290678,0.626051
+TRAIN,long call-led / short put-led,2024-10-07,-0.00408258,0.623495
+TRAIN,long call-led / short put-led,2024-10-14,-0.00322975,0.621481
+TRAIN,long call-led / short put-led,2024-10-21,-0.0323665,0.601366
+TRAIN,long call-led / short put-led,2024-10-28,-0.00682462,0.597262
+TRAIN,long call-led / short put-led,2024-11-04,-0.0115017,0.590393
+TRAIN,long call-led / short put-led,2024-11-11,0.00889975,0.595647
+TRAIN,long call-led / short put-led,2024-11-18,0.00334257,0.597638
+TRAIN,long call-led / short put-led,2024-11-25,-0.0634913,0.559693
+TRAIN,long call-led / short put-led,2024-12-02,-0.0163764,0.550527
+TRAIN,long call-led / short put-led,2024-12-09,-0.0291482,0.53448
+TRAIN,long call-led / short put-led,2024-12-16,-0.0188747,0.524392
+TRAIN,long call-led / short put-led,2024-12-23,-0.0292742,0.509041
+TRAIN,long call-led / short put-led,2024-12-30,-0.0151085,0.50135
+TRAIN,long call-led / short put-led,2025-01-06,-0.0721305,0.465188
+TRAIN,long call-led / short put-led,2025-01-13,-0.00771616,0.461598
+TRAIN,long call-led / short put-led,2025-01-20,-0.0181214,0.453233
+TRAIN,long call-led / short put-led,2025-01-27,-0.00164702,0.452487
+TRAIN,long call-led / short put-led,2025-02-03,-0.00284753,0.451198
+TRAIN,long call-led / short put-led,2025-02-10,-0.0276103,0.438741
+TRAIN,long call-led / short put-led,2025-02-17,-0.00465018,0.4367
+TRAIN,long call-led / short put-led,2025-02-24,-0.0101327,0.432275
+TRAIN,long call-led / short put-led,2025-03-03,0.00204171,0.433158
+TRAIN,long call-led / short put-led,2025-03-10,0.00111742,0.433642
+TRAIN,long call-led / short put-led,2025-03-17,0.02232,0.443321
+TRAIN,long call-led / short put-led,2025-03-24,-0.00779999,0.439863
+TRAIN,long call-led / short put-led,2025-03-31,-0.0188953,0.431552
+TRAIN,long call-led / short put-led,2025-04-07,-0.00548137,0.429186
+TRAIN,long call-led / short put-led,2025-04-14,-0.0168853,0.421939
+TRAIN,long call-led / short put-led,2025-04-21,-0.029511,0.409487
+TRAIN,long call-led / short put-led,2025-04-28,0.0376301,0.424896
+TRAIN,long call-led / short put-led,2025-05-05,0.00190699,0.425707
+TRAIN,long call-led / short put-led,2025-05-12,-0.0182228,0.417949
+TRAIN,long call-led / short put-led,2025-05-19,-0.0324631,0.404381
+TRAIN,long call-led / short put-led,2025-05-26,0.00831026,0.407742
+TRAIN,long call-led / short put-led,2025-06-02,0.00376541,0.409277
+TRAIN,long call-led / short put-led,2025-06-09,-0.0298434,0.397063
+TRAIN,long call-led / short put-led,2025-06-16,-0.0374417,0.382196
+TRAIN,long call-led / short put-led,2025-06-23,-0.00501975,0.380278
+TRAIN,long call-led / short put-led,2025-06-30,-0.022199,0.371836
+HOLDOUT,long call-led - SPY,2025-06-30,-0.00585161,0.994148
+HOLDOUT,long call-led - SPY,2025-07-07,-0.0212791,0.972994
+HOLDOUT,long call-led - SPY,2025-07-14,-0.0126418,0.960693
+HOLDOUT,long call-led - SPY,2025-07-21,-0.0284384,0.933373
+HOLDOUT,long call-led - SPY,2025-07-28,-0.0277245,0.907496
+HOLDOUT,long call-led - SPY,2025-08-04,0.00806565,0.914815
+HOLDOUT,long call-led - SPY,2025-08-11,0.013312,0.926993
+HOLDOUT,long call-led - SPY,2025-08-18,0.00460224,0.931259
+HOLDOUT,long call-led - SPY,2025-08-25,-0.00415448,0.927391
+HOLDOUT,long call-led - SPY,2025-09-01,-0.0145169,0.913928
+HOLDOUT,long call-led - SPY,2025-09-08,-0.00710062,0.907438
+HOLDOUT,long call-led - SPY,2025-09-15,-0.00681464,0.901254
+HOLDOUT,long call-led - SPY,2025-09-22,0.0167799,0.916377
+HOLDOUT,long call-led - SPY,2025-09-29,-0.00735757,0.909635
+HOLDOUT,long call-led - SPY,2025-10-06,-0.00398006,0.906015
+HOLDOUT,long call-led - SPY,2025-10-13,-0.020508,0.887434
+HOLDOUT,long call-led - SPY,2025-10-20,-0.0378561,0.853839
+HOLDOUT,long call-led - SPY,2025-10-27,0.00789439,0.86058
+HOLDOUT,long call-led - SPY,2025-11-03,-0.0048024,0.856447
+HOLDOUT,long call-led - SPY,2025-11-10,-0.00369027,0.853286
+HOLDOUT,long call-led - SPY,2025-11-17,-0.00449426,0.849452
+HOLDOUT,long call-led - SPY,2025-11-24,-0.00910404,0.841718
+HOLDOUT,long call-led - SPY,2025-12-01,0.0141243,0.853607
+HOLDOUT,long call-led - SPY,2025-12-08,0.00147284,0.854864
+HOLDOUT,long call-led - SPY,2025-12-15,-0.0243609,0.834039
+HOLDOUT,long call-led - SPY,2025-12-22,0.0190443,0.849922
+HOLDOUT,long call-led - SPY,2025-12-29,-0.00773521,0.843348
+HOLDOUT,long call-led - SPY,2026-01-05,0.00988458,0.851684
+HOLDOUT,long call-led - SPY,2026-01-12,-0.00221759,0.849796
+HOLDOUT,long call-led - SPY,2026-01-19,-0.0433641,0.812945
+HOLDOUT,long call-led - SPY,2026-01-26,0.0132494,0.823716
+HOLDOUT,long call-led - SPY,2026-02-02,-0.000383616,0.8234
+HOLDOUT,long call-led - SPY,2026-02-09,-0.00195634,0.821789
+HOLDOUT,long call-led - SPY,2026-02-16,0.00760658,0.82804
+HOLDOUT,long call-led - SPY,2026-02-23,-0.0186783,0.812574
+HOLDOUT,long call-led - SPY,2026-03-02,-0.00051212,0.812158
+HOLDOUT,long call-led - SPY,2026-03-09,0.00198343,0.813768
+HOLDOUT,long call-led - SPY,2026-03-16,0.0103143,0.822162
+HOLDOUT,long call-led - SPY,2026-03-23,0.00596426,0.827065
+HOLDOUT,long call-led - SPY,2026-03-30,-0.00434328,0.823473
+HOLDOUT,long call-led - SPY,2026-04-06,0.033841,0.85134
+HOLDOUT,long call-led - SPY,2026-04-13,-0.032136,0.823982
+HOLDOUT,long call-led - SPY,2026-04-20,-0.0128709,0.813376
+HOLDOUT,long call-led - SPY,2026-04-27,-0.00971654,0.805473
+HOLDOUT,long call-led - SPY,2026-05-04,-0.025084,0.785269
+HOLDOUT,long call-led - SPY,2026-05-11,0.0296424,0.808546
+HOLDOUT,long call-led - SPY,2026-05-18,-0.00509492,0.804426
+HOLDOUT,long call-led - SPY,2026-05-25,-0.0417408,0.770849
+HOLDOUT,long call-led - SPY,2026-06-01,-0.00273929,0.768737
+HOLDOUT,long call-led - SPY,2026-06-08,0.000695953,0.769272
+HOLDOUT,long call-led - SPY,2026-06-15,0.0152944,0.781038
+HOLDOUT,long call-led - SPY,2026-06-22,-0.0173388,0.767496
+HOLDOUT,long call-led - SPY,2026-06-29,-0.0441469,0.733613
+HOLDOUT,long call-led - SPY,2026-07-06,-0.00946562,0.726669
+HOLDOUT,long call-led - SPY,2026-07-13,0.00172466,0.727922
+HOLDOUT,long call-led - SPY,2026-07-20,-0.0270765,0.708213
+HOLDOUT,long call-led - SPY,2026-07-27,-0.0139188,0.698355
+HOLDOUT,long call-led - SPY,2026-08-03,0.000367175,0.698612
+HOLDOUT,long call-led - SPY,2026-08-10,0.00345717,0.701027
+HOLDOUT,long call-led - SPY,2026-08-17,-0.0185415,0.688029
+HOLDOUT,long call-led - SPY,2026-08-24,-0.00638764,0.683634
+HOLDOUT,long call-led - SPY,2026-08-31,-0.0314877,0.662108
+HOLDOUT,long call-led - SPY,2026-09-07,-0.0187413,0.649699
+HOLDOUT,long call-led - SPY,2026-09-14,-0.0119543,0.641932
+HOLDOUT,long call-led - SPY,2026-09-21,-0.00831153,0.636597
+HOLDOUT,long call-led - SPY,2026-09-28,-0.034273,0.614779
+HOLDOUT,long call-led - SPY,2026-10-05,-0.0182942,0.603532
+HOLDOUT,long call-led - SPY,2026-10-12,-0.00313114,0.601642
+HOLDOUT,long call-led - SPY,2026-10-19,0.0232312,0.615619
+HOLDOUT,long call-led - SPY,2026-10-26,0.00565395,0.6191
+HOLDOUT,long call-led - SPY,2026-11-02,-0.0235421,0.604525
+HOLDOUT,short put-led vs SPY,2025-06-30,0.0121357,1.01214
+HOLDOUT,short put-led vs SPY,2025-07-07,-0.0152727,0.996678
+HOLDOUT,short put-led vs SPY,2025-07-14,-0.0130339,0.983687
+HOLDOUT,short put-led vs SPY,2025-07-21,0.00649455,0.990076
+HOLDOUT,short put-led vs SPY,2025-07-28,6.5557e-05,0.990141
+HOLDOUT,short put-led vs SPY,2025-08-04,-0.0348212,0.955663
+HOLDOUT,short put-led vs SPY,2025-08-11,0.00474789,0.9602
+HOLDOUT,short put-led vs SPY,2025-08-18,-0.00354511,0.956796
+HOLDOUT,short put-led vs SPY,2025-08-25,-0.00556441,0.951472
+HOLDOUT,short put-led vs SPY,2025-09-01,-0.00108483,0.95044
+HOLDOUT,short put-led vs SPY,2025-09-08,0.008289,0.958318
+HOLDOUT,short put-led vs SPY,2025-09-15,-0.0236261,0.935677
+HOLDOUT,short put-led vs SPY,2025-09-22,-0.0451091,0.893469
+HOLDOUT,short put-led vs SPY,2025-09-29,-0.011943,0.882799
+HOLDOUT,short put-led vs SPY,2025-10-06,-0.00619943,0.877326
+HOLDOUT,short put-led vs SPY,2025-10-13,0.0115112,0.887425
+HOLDOUT,short put-led vs SPY,2025-10-20,0.00102472,0.888334
+HOLDOUT,short put-led vs SPY,2025-10-27,0.0149579,0.901622
+HOLDOUT,short put-led vs SPY,2025-11-03,0.0166024,0.916591
+HOLDOUT,short put-led vs SPY,2025-11-10,0.00524456,0.921398
+HOLDOUT,short put-led vs SPY,2025-11-17,-0.0197656,0.903186
+HOLDOUT,short put-led vs SPY,2025-11-24,0.00138452,0.904436
+HOLDOUT,short put-led vs SPY,2025-12-01,-0.0515541,0.857809
+HOLDOUT,short put-led vs SPY,2025-12-08,-0.0165947,0.843574
+HOLDOUT,short put-led vs SPY,2025-12-15,-0.012972,0.832631
+HOLDOUT,short put-led vs SPY,2025-12-22,-0.0117299,0.822864
+HOLDOUT,short put-led vs SPY,2025-12-29,-0.0152636,0.810305
+HOLDOUT,short put-led vs SPY,2026-01-05,-0.0123963,0.80026
+HOLDOUT,short put-led vs SPY,2026-01-12,-0.00428028,0.796834
+HOLDOUT,short put-led vs SPY,2026-01-19,0.0213818,0.813872
+HOLDOUT,short put-led vs SPY,2026-01-26,-0.00999574,0.805737
+HOLDOUT,short put-led vs SPY,2026-02-02,0.00925684,0.813196
+HOLDOUT,short put-led vs SPY,2026-02-09,-0.00403352,0.809916
+HOLDOUT,short put-led vs SPY,2026-02-16,-0.0380997,0.779058
+HOLDOUT,short put-led vs SPY,2026-02-23,-0.00556314,0.774724
+HOLDOUT,short put-led vs SPY,2026-03-02,0.0063266,0.779625
+HOLDOUT,short put-led vs SPY,2026-03-09,-0.0187137,0.765036
+HOLDOUT,short put-led vs SPY,2026-03-16,-0.0207055,0.749195
+HOLDOUT,short put-led vs SPY,2026-03-23,-0.0254483,0.730129
+HOLDOUT,short put-led vs SPY,2026-03-30,-0.038851,0.701763
+HOLDOUT,short put-led vs SPY,2026-04-06,-0.037712,0.675298
+HOLDOUT,short put-led vs SPY,2026-04-13,0.0267612,0.69337
+HOLDOUT,short put-led vs SPY,2026-04-20,-0.0233837,0.677157
+HOLDOUT,short put-led vs SPY,2026-04-27,-0.0090677,0.671016
+HOLDOUT,short put-led vs SPY,2026-05-04,0.00762163,0.67613
+HOLDOUT,short put-led vs SPY,2026-05-11,-0.0471185,0.644272
+HOLDOUT,short put-led vs SPY,2026-05-18,0.00916858,0.650179
+HOLDOUT,short put-led vs SPY,2026-05-25,0.00110604,0.650898
+HOLDOUT,short put-led vs SPY,2026-06-01,0.0162737,0.661491
+HOLDOUT,short put-led vs SPY,2026-06-08,-0.0024158,0.659893
+HOLDOUT,short put-led vs SPY,2026-06-15,0.0179734,0.671753
+HOLDOUT,short put-led vs SPY,2026-06-22,-0.0372868,0.646706
+HOLDOUT,short put-led vs SPY,2026-06-29,0.0241289,0.66231
+HOLDOUT,short put-led vs SPY,2026-07-06,0.0122834,0.670446
+HOLDOUT,short put-led vs SPY,2026-07-13,-0.0258489,0.653115
+HOLDOUT,short put-led vs SPY,2026-07-20,0.00339136,0.65533
+HOLDOUT,short put-led vs SPY,2026-07-27,-0.0142011,0.646024
+HOLDOUT,short put-led vs SPY,2026-08-03,-0.00837422,0.640614
+HOLDOUT,short put-led vs SPY,2026-08-10,0.0278788,0.658473
+HOLDOUT,short put-led vs SPY,2026-08-17,0.0164049,0.669276
+HOLDOUT,short put-led vs SPY,2026-08-24,0.00882188,0.67518
+HOLDOUT,short put-led vs SPY,2026-08-31,0.0071884,0.680033
+HOLDOUT,short put-led vs SPY,2026-09-07,0.0365501,0.704889
+HOLDOUT,short put-led vs SPY,2026-09-14,-0.0029454,0.702812
+HOLDOUT,short put-led vs SPY,2026-09-21,-0.00492567,0.699351
+HOLDOUT,short put-led vs SPY,2026-09-28,-0.00163417,0.698208
+HOLDOUT,short put-led vs SPY,2026-10-05,0.0400451,0.726168
+HOLDOUT,short put-led vs SPY,2026-10-12,-0.0294295,0.704797
+HOLDOUT,short put-led vs SPY,2026-10-19,-0.0525565,0.667755
+HOLDOUT,short put-led vs SPY,2026-10-26,-0.00287879,0.665833
+HOLDOUT,short put-led vs SPY,2026-11-02,0.0130943,0.674551
+HOLDOUT,long all spikes - SPY (unfiltered),2025-06-30,-0.00477418,0.995226
+HOLDOUT,long all spikes - SPY (unfiltered),2025-07-07,-0.00517031,0.99008
+HOLDOUT,long all spikes - SPY (unfiltered),2025-07-14,-0.0139762,0.976243
+HOLDOUT,long all spikes - SPY (unfiltered),2025-07-21,-0.0284968,0.948423
+HOLDOUT,long all spikes - SPY (unfiltered),2025-07-28,-0.0153412,0.933873
+HOLDOUT,long all spikes - SPY (unfiltered),2025-08-04,0.0209817,0.953467
+HOLDOUT,long all spikes - SPY (unfiltered),2025-08-11,-0.00133055,0.952199
+HOLDOUT,long all spikes - SPY (unfiltered),2025-08-18,0.00407799,0.956082
+HOLDOUT,long all spikes - SPY (unfiltered),2025-08-25,-0.00143942,0.954705
+HOLDOUT,long all spikes - SPY (unfiltered),2025-09-01,-0.00317316,0.951676
+HOLDOUT,long all spikes - SPY (unfiltered),2025-09-08,0.0104483,0.961619
+HOLDOUT,long all spikes - SPY (unfiltered),2025-09-15,-0.000476924,0.961161
+HOLDOUT,long all spikes - SPY (unfiltered),2025-09-22,0.0313818,0.991324
+HOLDOUT,long all spikes - SPY (unfiltered),2025-09-29,0.000856257,0.992173
+HOLDOUT,long all spikes - SPY (unfiltered),2025-10-06,-0.00960396,0.982644
+HOLDOUT,long all spikes - SPY (unfiltered),2025-10-13,-0.0353626,0.947895
+HOLDOUT,long all spikes - SPY (unfiltered),2025-10-20,-0.030676,0.918817
+HOLDOUT,long all spikes - SPY (unfiltered),2025-10-27,-0.00931816,0.910256
+HOLDOUT,long all spikes - SPY (unfiltered),2025-11-03,-0.0265106,0.886124
+HOLDOUT,long all spikes - SPY (unfiltered),2025-11-10,-0.0121086,0.875394
+HOLDOUT,long all spikes - SPY (unfiltered),2025-11-17,0.0082832,0.882646
+HOLDOUT,long all spikes - SPY (unfiltered),2025-11-24,-0.00703368,0.876437
+HOLDOUT,long all spikes - SPY (unfiltered),2025-12-01,0.00937359,0.884653
+HOLDOUT,long all spikes - SPY (unfiltered),2025-12-08,0.0102453,0.893716
+HOLDOUT,long all spikes - SPY (unfiltered),2025-12-15,-0.0191843,0.876571
+HOLDOUT,long all spikes - SPY (unfiltered),2025-12-22,0.0285132,0.901565
+HOLDOUT,long all spikes - SPY (unfiltered),2025-12-29,0.00390136,0.905082
+HOLDOUT,long all spikes - SPY (unfiltered),2026-01-05,0.0156576,0.919253
+HOLDOUT,long all spikes - SPY (unfiltered),2026-01-12,-0.00828643,0.911636
+HOLDOUT,long all spikes - SPY (unfiltered),2026-01-19,-0.0462804,0.869445
+HOLDOUT,long all spikes - SPY (unfiltered),2026-01-26,0.00501897,0.873809
+HOLDOUT,long all spikes - SPY (unfiltered),2026-02-02,-0.00498503,0.869453
+HOLDOUT,long all spikes - SPY (unfiltered),2026-02-09,-0.0110038,0.859886
+HOLDOUT,long all spikes - SPY (unfiltered),2026-02-16,0.0231804,0.879818
+HOLDOUT,long all spikes - SPY (unfiltered),2026-02-23,-0.00605569,0.87449
+HOLDOUT,long all spikes - SPY (unfiltered),2026-03-02,-0.0109509,0.864914
+HOLDOUT,long all spikes - SPY (unfiltered),2026-03-09,0.00248902,0.867067
+HOLDOUT,long all spikes - SPY (unfiltered),2026-03-16,0.00517616,0.871555
+HOLDOUT,long all spikes - SPY (unfiltered),2026-03-23,0.013435,0.883264
+HOLDOUT,long all spikes - SPY (unfiltered),2026-03-30,-0.0104126,0.874067
+HOLDOUT,long all spikes - SPY (unfiltered),2026-04-06,0.0472757,0.915389
+HOLDOUT,long all spikes - SPY (unfiltered),2026-04-13,-0.0324615,0.885674
+HOLDOUT,long all spikes - SPY (unfiltered),2026-04-20,-0.00681264,0.87964
+HOLDOUT,long all spikes - SPY (unfiltered),2026-04-27,-0.007672,0.872892
+HOLDOUT,long all spikes - SPY (unfiltered),2026-05-04,-0.0308928,0.845926
+HOLDOUT,long all spikes - SPY (unfiltered),2026-05-11,0.0329652,0.873812
+HOLDOUT,long all spikes - SPY (unfiltered),2026-05-18,0.012791,0.884989
+HOLDOUT,long all spikes - SPY (unfiltered),2026-05-25,-0.0415312,0.848234
+HOLDOUT,long all spikes - SPY (unfiltered),2026-06-01,-0.0144392,0.835986
+HOLDOUT,long all spikes - SPY (unfiltered),2026-06-08,-0.00375951,0.832843
+HOLDOUT,long all spikes - SPY (unfiltered),2026-06-15,0.00131102,0.833935
+HOLDOUT,long all spikes - SPY (unfiltered),2026-06-22,-0.00105685,0.833054
+HOLDOUT,long all spikes - SPY (unfiltered),2026-06-29,-0.0445953,0.795904
+HOLDOUT,long all spikes - SPY (unfiltered),2026-07-06,-0.0154631,0.783596
+HOLDOUT,long all spikes - SPY (unfiltered),2026-07-13,0.00187596,0.785066
+HOLDOUT,long all spikes - SPY (unfiltered),2026-07-20,-0.0186397,0.770433
+HOLDOUT,long all spikes - SPY (unfiltered),2026-07-27,-0.0112143,0.761793
+HOLDOUT,long all spikes - SPY (unfiltered),2026-08-03,-0.00166838,0.760522
+HOLDOUT,long all spikes - SPY (unfiltered),2026-08-10,-0.0105636,0.752488
+HOLDOUT,long all spikes - SPY (unfiltered),2026-08-17,-0.022305,0.735704
+HOLDOUT,long all spikes - SPY (unfiltered),2026-08-24,-0.0044764,0.732411
+HOLDOUT,long all spikes - SPY (unfiltered),2026-08-31,-0.0155894,0.720993
+HOLDOUT,long all spikes - SPY (unfiltered),2026-09-07,-0.0306407,0.698901
+HOLDOUT,long all spikes - SPY (unfiltered),2026-09-14,-0.0134792,0.689481
+HOLDOUT,long all spikes - SPY (unfiltered),2026-09-21,-0.010192,0.682453
+HOLDOUT,long all spikes - SPY (unfiltered),2026-09-28,-0.0233982,0.666485
+HOLDOUT,long all spikes - SPY (unfiltered),2026-10-05,-0.033421,0.644211
+HOLDOUT,long all spikes - SPY (unfiltered),2026-10-12,0.0017397,0.645331
+HOLDOUT,long all spikes - SPY (unfiltered),2026-10-19,0.0284124,0.663667
+HOLDOUT,long all spikes - SPY (unfiltered),2026-10-26,0.00799188,0.668971
+HOLDOUT,long all spikes - SPY (unfiltered),2026-11-02,-0.0218643,0.654344
+HOLDOUT,long call-led / short put-led,2025-06-30,0.00628406,1.00628
+HOLDOUT,long call-led / short put-led,2025-07-07,-0.0365518,0.969503
+HOLDOUT,long call-led / short put-led,2025-07-14,-0.0256756,0.94461
+HOLDOUT,long call-led / short put-led,2025-07-21,-0.0219438,0.923882
+HOLDOUT,long call-led / short put-led,2025-07-28,-0.0276589,0.898328
+HOLDOUT,long call-led / short put-led,2025-08-04,-0.0267556,0.874293
+HOLDOUT,long call-led / short put-led,2025-08-11,0.0180599,0.890082
+HOLDOUT,long call-led / short put-led,2025-08-18,0.00105712,0.891023
+HOLDOUT,long call-led / short put-led,2025-08-25,-0.00971889,0.882364
+HOLDOUT,long call-led / short put-led,2025-09-01,-0.0156017,0.868597
+HOLDOUT,long call-led / short put-led,2025-09-08,0.00118838,0.869629
+HOLDOUT,long call-led / short put-led,2025-09-15,-0.0304407,0.843157
+HOLDOUT,long call-led / short put-led,2025-09-22,-0.0283292,0.819271
+HOLDOUT,long call-led / short put-led,2025-09-29,-0.0193005,0.803459
+HOLDOUT,long call-led / short put-led,2025-10-06,-0.0101795,0.79528
+HOLDOUT,long call-led / short put-led,2025-10-13,-0.0089968,0.788125
+HOLDOUT,long call-led / short put-led,2025-10-20,-0.0368313,0.759097
+HOLDOUT,long call-led / short put-led,2025-10-27,0.0228523,0.776445
+HOLDOUT,long call-led / short put-led,2025-11-03,0.0118,0.785607
+HOLDOUT,long call-led / short put-led,2025-11-10,0.00155429,0.786828
+HOLDOUT,long call-led / short put-led,2025-11-17,-0.0242599,0.767739
+HOLDOUT,long call-led / short put-led,2025-11-24,-0.00771952,0.761813
+HOLDOUT,long call-led / short put-led,2025-12-01,-0.0374298,0.733298
+HOLDOUT,long call-led / short put-led,2025-12-08,-0.0151218,0.722209
+HOLDOUT,long call-led / short put-led,2025-12-15,-0.0373329,0.695247
+HOLDOUT,long call-led / short put-led,2025-12-22,0.00731433,0.700332
+HOLDOUT,long call-led / short put-led,2025-12-29,-0.0229989,0.684226
+HOLDOUT,long call-led / short put-led,2026-01-05,-0.00251168,0.682507
+HOLDOUT,long call-led / short put-led,2026-01-12,-0.00649787,0.678072
+HOLDOUT,long call-led / short put-led,2026-01-19,-0.0219823,0.663167
+HOLDOUT,long call-led / short put-led,2026-01-26,0.00325369,0.665324
+HOLDOUT,long call-led / short put-led,2026-02-02,0.00887323,0.671228
+HOLDOUT,long call-led / short put-led,2026-02-09,-0.00598986,0.667207
+HOLDOUT,long call-led / short put-led,2026-02-16,-0.0304931,0.646862
+HOLDOUT,long call-led / short put-led,2026-02-23,-0.0242415,0.631181
+HOLDOUT,long call-led / short put-led,2026-03-02,0.00581447,0.634851
+HOLDOUT,long call-led / short put-led,2026-03-09,-0.0167302,0.62423
+HOLDOUT,long call-led / short put-led,2026-03-16,-0.0103913,0.617744
+HOLDOUT,long call-led / short put-led,2026-03-23,-0.019484,0.605707
+HOLDOUT,long call-led / short put-led,2026-03-30,-0.0431943,0.579544
+HOLDOUT,long call-led / short put-led,2026-04-06,-0.00387104,0.577301
+HOLDOUT,long call-led / short put-led,2026-04-13,-0.00537483,0.574198
+HOLDOUT,long call-led / short put-led,2026-04-20,-0.0362546,0.553381
+HOLDOUT,long call-led / short put-led,2026-04-27,-0.0187842,0.542986
+HOLDOUT,long call-led / short put-led,2026-05-04,-0.0174624,0.533504
+HOLDOUT,long call-led / short put-led,2026-05-11,-0.0174761,0.52418
+HOLDOUT,long call-led / short put-led,2026-05-18,0.00407366,0.526316
+HOLDOUT,long call-led / short put-led,2026-05-25,-0.0406348,0.504929
+HOLDOUT,long call-led / short put-led,2026-06-01,0.0135344,0.511763
+HOLDOUT,long call-led / short put-led,2026-06-08,-0.00171984,0.510883
+HOLDOUT,long call-led / short put-led,2026-06-15,0.0332678,0.527879
+HOLDOUT,long call-led / short put-led,2026-06-22,-0.0546256,0.499043
+HOLDOUT,long call-led / short put-led,2026-06-29,-0.020018,0.489053
+HOLDOUT,long call-led / short put-led,2026-07-06,0.00281779,0.490431
+HOLDOUT,long call-led / short put-led,2026-07-13,-0.0241242,0.4786
+HOLDOUT,long call-led / short put-led,2026-07-20,-0.0236851,0.467264
+HOLDOUT,long call-led / short put-led,2026-07-27,-0.0281199,0.454125
+HOLDOUT,long call-led / short put-led,2026-08-03,-0.00800705,0.450489
+HOLDOUT,long call-led / short put-led,2026-08-10,0.031336,0.464605
+HOLDOUT,long call-led / short put-led,2026-08-17,-0.00213656,0.463612
+HOLDOUT,long call-led / short put-led,2026-08-24,0.00243424,0.464741
+HOLDOUT,long call-led / short put-led,2026-08-31,-0.0242993,0.453448
+HOLDOUT,long call-led / short put-led,2026-09-07,0.0178089,0.461524
+HOLDOUT,long call-led / short put-led,2026-09-14,-0.0148997,0.454647
+HOLDOUT,long call-led / short put-led,2026-09-21,-0.0132372,0.448629
+HOLDOUT,long call-led / short put-led,2026-09-28,-0.0359072,0.43252
+HOLDOUT,long call-led / short put-led,2026-10-05,0.0217509,0.441927
+HOLDOUT,long call-led / short put-led,2026-10-12,-0.0325607,0.427538
+HOLDOUT,long call-led / short put-led,2026-10-19,-0.0293253,0.415
+HOLDOUT,long call-led / short put-led,2026-10-26,0.00277516,0.416152
+HOLDOUT,long call-led / short put-led,2026-11-02,-0.0104478,0.411804

@@ -1,0 +1,2 @@
+start,end,days,corr_daily,corr_r10,top_decile_days_opra,top_decile_shared,mean_opra_pc,mean_cboe_pc,opra_high_days,opra_high_start,opra_high_effect21_pp,opra_high_t,opra_high_overlap_with_cboe_high
+2024-02-01,2026-12-04,710,0.631106,0.817838,71,45,0.56038,0.593948,29,2025-02-21,4.84558,2.00917,15

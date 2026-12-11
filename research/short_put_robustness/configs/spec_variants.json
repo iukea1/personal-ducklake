@@ -1,0 +1,223 @@
+{
+ "base": "base_train.json",
+ "runs": [
+  {
+   "name": "B0_baseline",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {}
+  },
+  {
+   "name": "a1_avoid_FOMC_CPI_before_expiry",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.avoid_events": [
+     "FOMC",
+     "CPI"
+    ]
+   }
+  },
+  {
+   "name": "a2_avoid_FOMC_CPI_next5",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.avoid_events": [
+     "FOMC",
+     "CPI"
+    ],
+    "options.event_window": 5
+   }
+  },
+  {
+   "name": "a3_avoid_FOMC_before_expiry",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.avoid_events": [
+     "FOMC"
+    ]
+   }
+  },
+  {
+   "name": "b0_iv_min_off",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.iv_min": null
+   }
+  },
+  {
+   "name": "b1_ivrv_min_0",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.iv_rv_min": 0.0
+   }
+  },
+  {
+   "name": "b2_ivrv_min_2pts",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.iv_rv_min": 0.02
+   }
+  },
+  {
+   "name": "b3_ivrank_min_30",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.iv_rank_min": 30.0
+   }
+  },
+  {
+   "name": "b4_ivrank_min_50",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.iv_rank_min": 50.0
+   }
+  },
+  {
+   "name": "c1_require_contango",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.require_contango": true
+   }
+  },
+  {
+   "name": "c2_vix_pct_max_80",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.vix_pct_max": 80.0
+   }
+  },
+  {
+   "name": "c3_vix_max_25",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.vix_max": 25.0
+   }
+  },
+  {
+   "name": "c4_trend_sma_200",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.trend_sma": 200
+   }
+  },
+  {
+   "name": "d1_no_take_profit",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.take_profit_pct": null
+   }
+  },
+  {
+   "name": "d2_close_at_21dte",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.exit_at_dte": 21
+   }
+  },
+  {
+   "name": "d3_roll_at_21dte",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.roll_on": "dte",
+    "options.roll_dte": 21
+   }
+  },
+  {
+   "name": "d4_no_stop_loss",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.stop_loss_pct": null
+   }
+  },
+  {
+   "name": "e1_slippage_5pct",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.05
+   }
+  },
+  {
+   "name": "e2_slippage_10pct",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.slippage_pct": 0.1
+   }
+  },
+  {
+   "name": "e3_trigger_close",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.trigger": "close"
+   }
+  },
+  {
+   "name": "e4_commission_065",
+   "window": [
+    "2024-02-01",
+    "2025-12-31"
+   ],
+   "set": {
+    "options.commission": 0.65
+   }
+  }
+ ]
+}

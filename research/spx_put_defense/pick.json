@@ -1,0 +1,52 @@
+{
+ "variant": "mart",
+ "delta": 16,
+ "constraints_met": true,
+ "train_net_mean": 6733.389882352941,
+ "train_max_dd": -132496.20400000003,
+ "combos_chosen": {
+  "8": {
+   "tp": [
+    "roll21",
+    "base"
+   ],
+   "stop": [
+    "sl200",
+    "dd10"
+   ],
+   "filter": "vixjump"
+  },
+  "16": {
+   "tp": [
+    "roll21",
+    "base"
+   ],
+   "stop": [
+    "dd10",
+    "sl200"
+   ],
+   "filter": "vixjump"
+  },
+  "32": {
+   "tp": [
+    "roll21",
+    "notp"
+   ],
+   "stop": [
+    "sl200",
+    "sl300"
+   ],
+   "filter": "vixjump"
+  }
+ },
+ "candidates": 69,
+ "n_runs": 84,
+ "n_constraint_ok": 62,
+ "note": "pick fixed to the pre-registered first-pass pick (PLAN amendment 4); top_now = what the ranking gives on this rerun",
+ "top_now": {
+  "variant": "mart",
+  "delta": 16,
+  "train_net_mean": 6733.389882352941,
+  "ok": true
+ }
+}

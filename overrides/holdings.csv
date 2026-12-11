@@ -1,0 +1,14 @@
+# Holdings screened daily for covered calls and short puts (gold holdings_option_candidates, stock_lake/gold/holdings_gold.py).
+# symbol = the stock/ETF ticker as in lake.prices (BRK.B); shares = shares held (calls are counted per 100: round_lots).
+# Lines starting with # are comments; the last line wins per symbol. Edit and rerun:
+#   scripts/build_gold.py --tables holdings_option_candidates
+# Seeded 2026-12-05 from Optlab's most-run "all holdings" portfolios (the "Megacap tech equal weight" preset in
+# backtest/webapp/api.py P_PRESETS, plus SPY); share counts are placeholders (one round lot each): set your own.
+symbol,shares
+SPY,100
+AAPL,100
+MSFT,100
+NVDA,100
+GOOGL,100
+AMZN,100
+META,100

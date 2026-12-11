@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "defaults-ko-preset",
+  "label": "check: defaults-ko-preset",
+  "description": "TODAY'S DEFAULTS: the web app's KO covered-call preset as the API builds it (called_away and cc_reenter_after_rebuy from the defaults)",
+  "tags": [
+    "defaults"
+  ],
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "KO",
+        "weight": 1.0
+      }
+    ],
+    "start": "2024-02-01",
+    "capital": 62000.0,
+    "rebalance": "none",
+    "dividends": "cash"
+  },
+  "options": {
+    "ticker": "KO",
+    "structure": "Covered call",
+    "call_delta": 0.15,
+    "target_dte": 35,
+    "dte_min": 28,
+    "dte_max": 49,
+    "monthly_only": false,
+    "entry_freq": "weekly",
+    "take_profit_pct": 60.0,
+    "exit_sessions_before_expiry": 0
+  },
+  "expect": {
+    "final_equity": 93188.24,
+    "trades": 46,
+    "cc_contracts_sold": 458,
+    "cc_called_away": 5,
+    "dividends_received": 5632.26,
+    "shares_end": 12.27
+  }
+}

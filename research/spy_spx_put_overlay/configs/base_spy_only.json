@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "kind": "portfolio",
+ "label": "spy_spx_put_overlay SPY only",
+ "portfolio": {
+  "holdings": [
+   {
+    "symbol": "SPY",
+    "weight": 1.0
+   }
+  ],
+  "start": "2024-02-01",
+  "end": "latest",
+  "capital": 1000000,
+  "rebalance": "none",
+  "benchmark": "SPY",
+  "dividends": "reinvest",
+  "margin_model": "pm",
+  "pm_move": 0.15,
+  "margin_call": "liquidate",
+  "interest_on_cash": true
+ },
+ "options": null
+}

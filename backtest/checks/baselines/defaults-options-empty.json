@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "kind": "options",
+  "name": "defaults-options-empty",
+  "label": "check: defaults-options-empty",
+  "description": "TODAY'S DEFAULTS: an empty options config (= POST /api/backtest {}); moves if a Config default changes",
+  "tags": [
+    "defaults"
+  ],
+  "options": {},
+  "expect": {
+    "final_equity": 162277.38,
+    "trades": 23
+  }
+}

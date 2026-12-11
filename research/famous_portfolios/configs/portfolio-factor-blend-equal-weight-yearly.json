@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "kind": "portfolio",
+  "name": "portfolio-factor-blend-equal-weight-yearly",
+  "label": "Factor blend, equal weight, yearly",
+  "description": "IJS (small value), VTV (value), MTUM (momentum), USMV (min-vol) and QUAL (quality) at 20% each, rebalanced yearly: the five factor tilts, no market or growth sleeve.",
+  "tags": [
+    "preset"
+  ],
+  "portfolio": {
+    "holdings": [
+      {
+        "symbol": "IJS",
+        "weight": 0.2
+      },
+      {
+        "symbol": "VTV",
+        "weight": 0.2
+      },
+      {
+        "symbol": "MTUM",
+        "weight": 0.2
+      },
+      {
+        "symbol": "USMV",
+        "weight": 0.2
+      },
+      {
+        "symbol": "QUAL",
+        "weight": 0.2
+      }
+    ],
+    "start": "2016-01-04",
+    "end": "2026-11-06",
+    "capital": 150000.0,
+    "rebalance": "yearly",
+    "drift_pct": 5.0,
+    "leverage": 1.0,
+    "cost_bps": 5.0,
+    "margin_model": "reg_t",
+    "pm_move": 0.15,
+    "interest_on_cash": true,
+    "margin_spread": 0.015,
+    "margin_call": "liquidate",
+    "benchmark": "SPY",
+    "dividends": "reinvest",
+    "universe": null
+  },
+  "options": null
+}

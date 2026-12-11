@@ -1,0 +1,59 @@
+# Shared DuckLake: Postgres holds the catalog, SeaweedFS (S3 API) holds the Parquet files.
+# Start: docker compose up -d   (reads PGPASSWORD, S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY from .env)
+# BIND_ADDR=127.0.0.1 keeps both local; set it to this host's LAN IP so other homelab machines can attach.
+services:
+  ducklake-catalog:
+    image: postgres:19   # prod moved 17 -> 19 on 2026-11-29 by dump/restore (README "Shared lake")
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ducklake
+      POSTGRES_DB: ducklake
+      POSTGRES_PASSWORD: ${PGPASSWORD:?set PGPASSWORD in .env}
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:5432:5432"
+    volumes:
+      # postgres:18+ images keep data in /var/lib/postgresql/<major>/docker: mount the parent. Mounting
+      # /var/lib/postgresql/data (the <= 17 layout) leaves the catalog in an anonymous volume.
+      - ducklake_pg:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ducklake -d ducklake"]
+      interval: 5s
+      retries: 10
+
+  seaweedfs:
+    image: chrislusf/seaweedfs:4.50   # = prod (ci-runners), pinned 2026-12-02
+    restart: unless-stopped
+    command: server -dir=/data -s3 -s3.port=8333
+    environment:
+      AWS_ACCESS_KEY_ID: ${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID in .env}
+      AWS_SECRET_ACCESS_KEY: ${S3_SECRET_ACCESS_KEY:?set S3_SECRET_ACCESS_KEY in .env}
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:8333:8333"   # S3 API only
+    volumes:
+      - ducklake_s3:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:9333/cluster/status >/dev/null"]
+      interval: 5s
+      retries: 20
+
+  # One-shot: create the bucket if it doesn't exist yet (safe to re-run).
+  seaweedfs-init:
+    image: chrislusf/seaweedfs:4.50
+    depends_on:
+      seaweedfs:
+        condition: service_healthy
+    environment:
+      BUCKET: ${DUCKLAKE_BUCKET:-ducklake}
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        until echo "s3.bucket.list" | weed shell -master=seaweedfs:9333 2>/dev/null | grep -qw "$$BUCKET"; do
+          echo "s3.bucket.create -name $$BUCKET" | weed shell -master=seaweedfs:9333 >/dev/null 2>&1
+          sleep 2
+        done
+        echo "bucket $$BUCKET ready"
+    restart: "no"
+
+volumes:
+  ducklake_pg:
+  ducklake_s3:

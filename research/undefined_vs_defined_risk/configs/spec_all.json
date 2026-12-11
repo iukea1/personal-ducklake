@@ -1,0 +1,1029 @@
+{
+ "base": "base.json",
+ "runs": [
+  {
+   "name": "CORE_ERA1_fixed_naked_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA1_fixed_w10_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA1_fixed_w05_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA1_fixed_w02_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_pm_naked_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_pm_w10_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_pm_w05_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_pm_w02_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_regt_naked_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_regt_w10_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_regt_w05_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA1_bp_regt_w02_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA1_risk_naked_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA1_risk_w10_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA1_risk_w05_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA1_risk_w02_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA2_fixed_naked_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA2_fixed_w10_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA2_fixed_w05_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA2_fixed_w02_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_pm_naked_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_pm_w10_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_pm_w05_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_pm_w02_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_regt_naked_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_regt_w10_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_regt_w05_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA2_bp_regt_w02_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.margin_model": "reg_t",
+    "options.pm_grid": null
+   }
+  },
+  {
+   "name": "CORE_ERA2_risk_naked_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA2_risk_w10_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA2_risk_w05_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "CORE_ERA2_risk_w02_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "risk_pct",
+    "options.risk_pct": 0.02
+   }
+  },
+  {
+   "name": "D30_ERA1_fixed_naked_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Short put",
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA1_fixed_w10_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA1_fixed_w05_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA1_fixed_w02_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA1_bp_pm_naked_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA1_bp_pm_w10_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA1_bp_pm_w05_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA1_bp_pm_w02_30",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA2_fixed_naked_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Short put",
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA2_fixed_w10_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA2_fixed_w05_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA2_fixed_w02_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2
+   }
+  },
+  {
+   "name": "D30_ERA2_bp_pm_naked_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA2_bp_pm_w10_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA2_bp_pm_w05_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "D30_ERA2_bp_pm_w02_30",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.3,
+    "options.max_delta_miss": 0.075,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35
+   }
+  },
+  {
+   "name": "HOLD_ERA1_fixed_naked_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_fixed_w10_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_fixed_w05_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_fixed_w02_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_bp_pm_naked_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_bp_pm_w10_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_bp_pm_w05_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA1_bp_pm_w02_16",
+   "window": [
+    "2010-01-04",
+    "2017-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_fixed_naked_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_fixed_w10_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_fixed_w05_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_fixed_w02_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "fixed",
+    "options.fixed_qty": 2,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_bp_pm_naked_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Short put",
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_bp_pm_w10_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.1,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_bp_pm_w05_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.05,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  },
+  {
+   "name": "HOLD_ERA2_bp_pm_w02_16",
+   "window": [
+    "2018-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.structure": "Put credit spread",
+    "options.wing_delta": 0.02,
+    "options.sizing": "bp_pct",
+    "options.bp_pct": 0.08,
+    "options.max_bp_util": 0.35,
+    "options.take_profit_pct": null,
+    "options.exit_at_dte": null
+   }
+  }
+ ]
+}

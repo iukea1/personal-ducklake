@@ -1,0 +1,3 @@
+rule,window,start,end,sharpe_excess,cagr,max_dd,years,time_in,switches_per_year,bh_sharpe_excess,bh_cagr,bh_max_dd,diff,diff_lo90,diff_hi90
+"C1c INDEX r1 high, 1 session (entry)",TRAIN,2007-11-01,2014-12-31,0.697021,0.0465611,-0.0770094,7.15873,0.094235,38.2749,0.387067,0.0683109,-0.532898,0.309954,-0.389452,0.821282
+"C1c INDEX r1 high, 1 session (entry)",HOLDOUT,2015-01-02,2026-09-30,0.0659333,0.0232335,-0.1663,11.7183,0.0988825,36.5242,0.681543,0.136172,-0.342163,-0.61561,-1.14873,-0.173067

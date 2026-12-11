@@ -1,0 +1,9 @@
+version,window,side,n,day_t_pct,quintile_placebo_day_t_pct,nearest_placebo_day_t_pct,effect1_pp,t1,effect5_pp,t5,effect21_pp,t21
+"A: return_tr, all jumps kept",TRAIN,call,2708,2.68355,1.84727,1.91512,-0.0352358,-0.351399,0.17126,0.679638,0.178936,0.433231
+"A: return_tr, all jumps kept",TRAIN,put,2352,-0.858425,-0.546287,-0.729695,0.115972,0.655704,0.0514398,0.216417,0.227372,0.52072
+"A: return_tr, all jumps kept",HOLDOUT,call,3886,2.49506,1.94292,1.9894,0.263452,2.77827,0.277394,1.41177,0.293651,0.452278
+"A: return_tr, all jumps kept",HOLDOUT,put,2703,0.0851401,-0.225388,-0.448947,0.0112215,0.0657755,0.545231,1.74157,1.16824,1.29771
+B: uncorroborated jumps dropped,TRAIN,call,2700,2.67752,1.83073,1.90171,-0.00137891,-0.0142911,0.087307,0.368093,-0.12815,-0.383429
+B: uncorroborated jumps dropped,TRAIN,put,2336,-1.18522,-0.582258,-0.784858,0.061266,0.445364,0.0334844,0.145105,0.136495,0.295675
+B: uncorroborated jumps dropped,HOLDOUT,call,3877,2.5228,1.94148,2.00017,0.225546,2.55184,0.291783,1.30701,0.440654,0.687401
+B: uncorroborated jumps dropped,HOLDOUT,put,2673,-0.736478,-0.314179,-0.572654,-0.0381948,-0.257218,0.427904,1.39919,0.512396,0.687818

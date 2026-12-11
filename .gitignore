@@ -1,0 +1,32 @@
+# secrets and local config
+.env
+.claude/settings.local.json
+# deploy/: Dagster stack credentials and provision_domain.sh output (deploy/README.md)
+deploy/.env
+deploy/.secrets/
+# notebooks container: read-only lake credentials (deploy/notebooks_env.py); notebooks live in data/notebooks/
+deploy/notebooks.env
+
+# data: lake, job queue, raw API archives, logs, caches (~15 GB)
+data/
+
+# python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.playwright-mcp/
+
+# backtest/ (backtester, Optlab web app, AI assistant): source and results/ (run history; binaries via Git LFS) are tracked.
+# Everything rebuildable from the prod lake (cache/, catalog*/, signals/), secrets, envs, builds and logs is not.
+backtest/.env
+backtest/.tools/
+backtest/webapp/frontend/node_modules/
+backtest/webapp/frontend/dist/
+backtest/logs/
+backtest/cache/
+backtest/catalog*/
+backtest/signals/
+
+# Private research notes: never commit
+private_notes/

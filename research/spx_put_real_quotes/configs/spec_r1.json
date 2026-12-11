@@ -1,0 +1,16 @@
+{
+ "base": "base.json",
+ "runs": [
+  {
+   "name": "R1CMP_16_base",
+   "window": [
+    "2013-01-02",
+    "2023-12-29"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04
+   }
+  }
+ ]
+}

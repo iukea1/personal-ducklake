@@ -1,0 +1,36 @@
+{
+ "base": "chosen.json",
+ "runs": [
+  {
+   "name": "TEST_chosen_QQQ",
+   "window": [
+    "2026-01-02",
+    "2026-12-03"
+   ],
+   "set": {
+    "options.ticker": "QQQ"
+   }
+  },
+  {
+   "name": "TEST_chosen_SPX_150k",
+   "window": [
+    "2026-02-02",
+    "2026-12-03"
+   ],
+   "set": {
+    "options.ticker": "SPX"
+   }
+  },
+  {
+   "name": "TEST_chosen_SPX_1500k",
+   "window": [
+    "2026-02-02",
+    "2026-12-03"
+   ],
+   "set": {
+    "options.ticker": "SPX",
+    "options.capital": 1500000.0
+   }
+  }
+ ]
+}

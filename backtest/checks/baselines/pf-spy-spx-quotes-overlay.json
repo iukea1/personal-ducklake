@@ -1,0 +1,76 @@
+{
+ "version": 1,
+ "kind": "portfolio",
+ "name": "pf-spy-spx-quotes-overlay",
+ "label": "check: pf-spy-spx-quotes-overlay",
+ "description": "$1M SPY (portfolio margin) + a 16Δ ~45 DTE SPX put overlay on the OptionsDX quotes (sell at the bid, buy at the ask), roll_on dte 21 to a fresh pick, bp_base equity 35%, pm_grid vol_shifts [0, +0.10], 2018-01..06 (Feb 2018)",
+ "tags": [
+  "quotes"
+ ],
+ "portfolio": {
+  "holdings": [
+   {
+    "symbol": "SPY",
+    "weight": 1.0
+   }
+  ],
+  "start": "2018-01-02",
+  "end": "2018-06-29",
+  "capital": 1000000,
+  "rebalance": "none",
+  "margin_model": "pm",
+  "pm_move": 0.15,
+  "margin_call": "liquidate",
+  "benchmark": "SPY",
+  "dividends": "reinvest",
+  "interest_on_cash": true
+ },
+ "options": {
+  "ticker": "SPX",
+  "quotes": "optionsdx",
+  "structure": "Short put",
+  "put_underlyings": "none",
+  "put_delta": 0.16,
+  "entry_freq": "weekly",
+  "target_dte": 45,
+  "dte_min": 35,
+  "dte_max": 55,
+  "monthly_only": false,
+  "min_volume": 0,
+  "max_delta_miss": 0.04,
+  "take_profit_pct": null,
+  "exit_sessions_before_expiry": 0,
+  "sizing": "bp_pct",
+  "bp_pct": 0.35,
+  "max_bp_util": 0.35,
+  "max_open": 1,
+  "commission": 1.25,
+  "roll_on": "dte",
+  "roll_dte": 21,
+  "roll_qty": "resize",
+  "pm_grid": {
+   "vol_shifts": [
+    0.0,
+    0.1
+   ],
+   "house_move": -0.15
+  },
+  "mark_missing": "model",
+  "bp_base": "equity",
+  "fee_pct": 0.0,
+  "slippage_pct": 0.0
+ },
+ "expect": {
+  "final_equity": 1002497.73,
+  "trades": 8,
+  "options_pnl": -15083.25,
+  "rolls": 8,
+  "margin_calls": 0,
+  "quote_spread_cost": 7245.5,
+  "quote_exits_deferred": 0,
+  "attribution_residual": {
+   "value": 0.0,
+   "abs": 1e-06
+  }
+ }
+}

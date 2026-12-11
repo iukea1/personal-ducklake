@@ -1,0 +1,32 @@
+# Slim image for dagster-webserver and dagster-daemon (deploy/compose.yaml). No lake code: runs execute in
+# lake-markets:<sha> containers started by the DockerRunLauncher.
+#
+# Versions MUST match the dagster packages locked in uv.lock (built into lake-markets by deploy/Dockerfile.lake),
+# or the webserver/daemon and the code servers speak different gRPC/serdes versions. deploy/release.sh reads them
+# from the released commit's uv.lock and passes them as build args; there is deliberately no default.
+FROM python:3.12-slim
+
+ARG DAGSTER_VERSION
+ARG DAGSTER_LIBS_VERSION
+RUN test -n "$DAGSTER_VERSION" && test -n "$DAGSTER_LIBS_VERSION" \
+    || { echo "build with --build-arg DAGSTER_VERSION=... --build-arg DAGSTER_LIBS_VERSION=... (from uv.lock)"; exit 1; }
+
+RUN pip install --no-cache-dir \
+        "dagster==${DAGSTER_VERSION}" \
+        "dagster-webserver==${DAGSTER_VERSION}" \
+        "dagster-graphql==${DAGSTER_VERSION}" \
+        "dagster-postgres==${DAGSTER_LIBS_VERSION}" \
+        "dagster-docker==${DAGSTER_LIBS_VERSION}"
+
+# Same uid as the lake image's app user and the host owner of data/, so compute logs are readable both ways.
+RUN useradd --uid 1000 --create-home --home-dir /home/app app \
+    && mkdir -p /opt/dagster/dagster_home \
+    && chown -R app:app /opt/dagster
+ENV DAGSTER_HOME=/opt/dagster/dagster_home
+# Build context is deploy/ of the released commit; a change to either file ships with the next release.
+COPY --chown=app:app dagster.yaml workspace.yaml /opt/dagster/dagster_home/
+WORKDIR /opt/dagster/dagster_home
+USER app
+
+LABEL org.opencontainers.image.title="lake-dagster" \
+      dagster.version="${DAGSTER_VERSION}"

@@ -1,0 +1,16 @@
+model,config,account,months,paid_all,end_equity,low_equity,max_dd_monthly,worst_month,worst_month_ret
+"round 1 engine B (model prices), monthly",base8,1000000,36,True,1051629,736017,0.264,2008-10,-0.1103
+"round 1 engine B (model prices), monthly",base8,1500000,36,True,1830573,1203935,0.1974,2008-10,-0.1103
+"round 1 engine B (model prices), monthly",base8,2000000,36,True,2609518,1671854,0.1641,2008-10,-0.1103
+"round 1 engine B (model prices), monthly",base8,2500000,36,True,3388462,2139773,0.1553,2008-10,-0.1103
+"round 1 engine B (model prices), monthly",base8,3000000,36,True,4167407,2607692,0.1541,2008-10,-0.1103
+"round 1 engine B (model prices), monthly",base16,1000000,36,True,714302,608624,0.3914,2008-10,-0.2035
+"round 1 engine B (model prices), monthly",base16,1500000,36,True,1277695,1010498,0.3263,2008-10,-0.2035
+"round 1 engine B (model prices), monthly",base16,2000000,36,True,1841088,1404142,0.2988,2008-10,-0.2035
+"round 1 engine B (model prices), monthly",base16,2500000,36,True,2404481,1797787,0.2825,2008-10,-0.2035
+"round 1 engine B (model prices), monthly",base16,3000000,36,True,2967874,2191431,0.2723,2008-10,-0.2035
+"round 1 engine B (model prices), monthly",base25,1000000,36,True,472294,444117,0.5559,2008-10,-0.3435
+"round 1 engine B (model prices), monthly",base25,1500000,36,True,879123,758995,0.4949,2008-10,-0.3435
+"round 1 engine B (model prices), monthly",base25,2000000,36,True,1285951,1073872,0.4649,2008-10,-0.3435
+"round 1 engine B (model prices), monthly",base25,2500000,36,True,1692780,1388750,0.4475,2008-10,-0.3435
+"round 1 engine B (model prices), monthly",base25,3000000,36,True,2099609,1703628,0.4371,2008-10,-0.3435

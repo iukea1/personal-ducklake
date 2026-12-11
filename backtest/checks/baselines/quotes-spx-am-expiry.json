@@ -1,0 +1,37 @@
+{
+ "version": 1,
+ "kind": "options",
+ "label": "check: quotes-spx-am-expiry",
+ "options": {
+  "ticker": "SPX",
+  "start": "2015-06-01",
+  "end": "2017-06-30",
+  "structure": "Put credit spread",
+  "put_delta": 0.2,
+  "wing_mode": "width",
+  "wing_width": 50,
+  "entry_freq": "monthly",
+  "target_dte": 30,
+  "dte_min": 20,
+  "dte_max": 45,
+  "monthly_only": true,
+  "exit_sessions_before_expiry": 0,
+  "sizing": "fixed",
+  "fixed_qty": 2,
+  "capital": 200000,
+  "quotes": "optionsdx",
+  "quote_series": "am"
+ },
+ "name": "quotes-spx-am-expiry",
+ "description": "SPX quotes, AM series only: monthly put credit spreads held to settlement 2015-06..2017-06; Thursday-dated (to 2016-08) and Friday-dated monthlies settle on Cboe's SET (special opening quotation) of the settlement morning",
+ "tags": [
+  "quotes"
+ ],
+ "expect": {
+  "final_equity": 196612.9,
+  "trades": 21,
+  "am_settlements": 21,
+  "am_settle_proxy": 0,
+  "pm_settlements": 0
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "extraPaths": [".", "scripts"],
+  "exclude": [".claude/worktrees", "data", "backtest/results", "backtest/cache", "**/node_modules", "**/__pycache__"],
+  "executionEnvironments": [
+    {"root": "backtest", "venv": ".venv", "extraPaths": ["backtest"]},
+    {"root": "."}
+  ],
+  "reportMissingModuleSource": "none"
+}

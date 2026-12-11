@@ -1,0 +1,17 @@
+window,form,one_way_cost_bp,weeks,mean_week_gross_pct,mean_week_net_pct,t_net,names_per_week
+TRAIN,long call-led - SPY,10,71,-0.0954834,-0.295483,-1.11687,35.0282
+TRAIN,long call-led - SPY,30,71,-0.0954834,-0.695483,-2.62878,35.0282
+TRAIN,short put-led vs SPY,10,71,0.00740045,-0.1926,-0.812068,30.831
+TRAIN,short put-led vs SPY,30,71,0.00740045,-0.5926,-2.49861,30.831
+TRAIN,long call-led / short put-led,10,71,-0.088083,-0.488083,-2.14709,65.8592
+TRAIN,long call-led / short put-led,30,71,-0.088083,-1.28808,-5.66631,65.8592
+TRAIN,long all spikes - SPY (control),10,71,-0.0917085,-0.291708,-1.23492,116.352
+TRAIN,long all spikes - SPY (control),30,71,-0.0917085,-0.691708,-2.92828,116.352
+HOLDOUT,long call-led - SPY,10,69,-0.202497,-0.402497,-1.64741,49.8841
+HOLDOUT,long call-led - SPY,30,69,-0.202497,-0.802497,-3.2846,49.8841
+HOLDOUT,short put-led vs SPY,10,69,0.0655224,-0.134478,-0.504995,35.1884
+HOLDOUT,short put-led vs SPY,30,69,0.0655224,-0.534478,-2.00709,35.1884
+HOLDOUT,long call-led / short put-led,10,69,-0.136975,-0.536975,-2.1635,85.0725
+HOLDOUT,long call-led / short put-led,30,69,-0.136975,-1.33698,-5.38675,85.0725
+HOLDOUT,long all spikes - SPY (control),10,69,-0.116382,-0.316382,-1.24273,137.594
+HOLDOUT,long all spikes - SPY (control),30,69,-0.116382,-0.716382,-2.8139,137.594

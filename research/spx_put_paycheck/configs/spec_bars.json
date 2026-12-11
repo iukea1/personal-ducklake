@@ -1,0 +1,367 @@
+{
+ "base": "base_bars.json",
+ "runs": [
+  {
+   "name": "B_base16_grid",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.pm_grid": {
+     "house_move": -0.15
+    }
+   }
+  },
+  {
+   "name": "B_base16_shock",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "B_notp16_grid",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null,
+    "options.pm_grid": {
+     "house_move": -0.15
+    }
+   }
+  },
+  {
+   "name": "B_notp16_shock",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "B_rollstop16_grid",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0,
+    "options.pm_grid": {
+     "house_move": -0.15
+    }
+   }
+  },
+  {
+   "name": "B_rollstop16_shock",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "B_base8_grid",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.pm_grid": {
+     "house_move": -0.15
+    }
+   }
+  },
+  {
+   "name": "B_base8_shock",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "B_base25_grid",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.25,
+    "options.max_delta_miss": 0.0625,
+    "options.pm_grid": {
+     "house_move": -0.15
+    }
+   }
+  },
+  {
+   "name": "B_base25_shock",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.25,
+    "options.max_delta_miss": 0.0625,
+    "options.pm_grid": {
+     "house_move": -0.15,
+     "vol_shifts": [
+      0.0,
+      0.1
+     ]
+    }
+   }
+  },
+  {
+   "name": "B_base16_grid_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "B_notp16_grid_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "B_rollstop16_grid_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "B_base8_grid_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "B_base25_grid_slip0",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.25,
+    "options.max_delta_miss": 0.0625,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.slippage_pct": 0.0
+   }
+  },
+  {
+   "name": "B_base16_grid_vol10",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.max_volume_pct": 0.1
+   }
+  },
+  {
+   "name": "B_notp16_grid_vol10",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.take_profit_pct": null,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.max_volume_pct": 0.1
+   }
+  },
+  {
+   "name": "B_rollstop16_grid_vol10",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.16,
+    "options.max_delta_miss": 0.04,
+    "options.roll": {
+     "at_dte": 21,
+     "when": "unprofitable",
+     "target_dte": 45,
+     "dte_range": [
+      30,
+      60
+     ],
+     "same_strike": true,
+     "max_rolls": 3
+    },
+    "options.stop_loss_pct": 100.0,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.max_volume_pct": 0.1
+   }
+  },
+  {
+   "name": "B_base8_grid_vol10",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.08,
+    "options.max_delta_miss": 0.02,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.max_volume_pct": 0.1
+   }
+  },
+  {
+   "name": "B_base25_grid_vol10",
+   "window": [
+    "2024-02-01",
+    "latest"
+   ],
+   "set": {
+    "options.put_delta": 0.25,
+    "options.max_delta_miss": 0.0625,
+    "options.pm_grid": {
+     "house_move": -0.15
+    },
+    "options.max_volume_pct": 0.1
+   }
+  }
+ ]
+}
